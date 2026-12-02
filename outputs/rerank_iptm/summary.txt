@@ -1,0 +1,67 @@
+L Sfrugiperda   E1 n= 41 rho=+0.94 top1_igual=False top10_comum=9/10
+L Sfrugiperda   E2 n= 10 rho=+0.45 top1_igual=False top10_comum=10/10
+L Sfrugiperda   E3 n= 10 rho=+0.94 delta>0: conf=9 ipTM=9 mesmo_sinal=10
+L Slitura       E1 n= 58 rho=+0.87 top1_igual=True  top10_comum=7/10
+L Slitura       E2 n= 10 rho=+0.82 top1_igual=False top10_comum=10/10
+L Slitura       E3 n=  9 rho=+0.98 delta>0: conf=5 ipTM=5 mesmo_sinal=9
+L Onubilalis    E1 n= 65 rho=+0.86 top1_igual=False top10_comum=7/10
+L Onubilalis    E2 n= 10 rho=+0.81 top1_igual=True  top10_comum=10/10
+L Onubilalis    E3 n=  9 rho=+0.83 delta>0: conf=7 ipTM=7 mesmo_sinal=9
+L Dsaccharalis  E1 n= 70 rho=+0.89 top1_igual=False top10_comum=7/10
+L Dsaccharalis  E2 n= 10 rho=+0.78 top1_igual=True  top10_comum=10/10
+L Dsaccharalis  E3 n= 10 rho=+0.98 delta>0: conf=9 ipTM=7 mesmo_sinal=8
+L Cincludens    E1 n= 77 rho=+0.87 top1_igual=False top10_comum=4/10
+L Cincludens    E2 n= 10 rho=+0.64 top1_igual=False top10_comum=10/10
+L Cincludens    E3 n= 10 rho=+0.89 delta>0: conf=8 ipTM=6 mesmo_sinal=8
+L Hvirescens    E1 n= 57 rho=+0.86 top1_igual=False top10_comum=8/10
+L Hvirescens    E2 n= 10 rho=+0.59 top1_igual=True  top10_comum=10/10
+L Hvirescens    E3 n= 10 rho=+0.81 delta>0: conf=8 ipTM=7 mesmo_sinal=9
+L Pxylostella   E1 n= 86 rho=+0.69 top1_igual=False top10_comum=4/10
+L Pxylostella   E2 n= 10 rho=+0.55 top1_igual=False top10_comum=10/10
+L Pxylostella   E3 n= 10 rho=+0.87 delta>0: conf=7 ipTM=6 mesmo_sinal=9
+L Agemmatalis   E1 n= 73 rho=+0.91 top1_igual=False top10_comum=6/10
+L Agemmatalis   E2 n= 10 rho=+0.78 top1_igual=False top10_comum=10/10
+L Agemmatalis   E3 n= 10 rho=+0.58 delta>0: conf=10 ipTM=10 mesmo_sinal=10
+M Sfrugiperda   E1 n= 41 rho=+0.87 top1_igual=False top10_comum=7/10
+M Sfrugiperda   E2 n= 10 rho=+0.54 top1_igual=False top10_comum=10/10
+M Sfrugiperda   E3 n= 10 rho=+0.89 delta>0: conf=6 ipTM=7 mesmo_sinal=9
+M Slitura       E1 n= 58 rho=+0.95 top1_igual=False top10_comum=9/10
+M Slitura       E2 n= 10 rho=+0.88 top1_igual=False top10_comum=10/10
+M Slitura       E3 n=  9 rho=+0.47 delta>0: conf=8 ipTM=5 mesmo_sinal=6
+M Onubilalis    E1 n= 65 rho=+0.91 top1_igual=False top10_comum=8/10
+M Onubilalis    E2 n= 10 rho=+0.85 top1_igual=True  top10_comum=10/10
+M Onubilalis    E3 n= 10 rho=+0.78 delta>0: conf=6 ipTM=4 mesmo_sinal=8
+M Dsaccharalis  E1 n= 70 rho=+0.87 top1_igual=False top10_comum=5/10
+M Dsaccharalis  E2 n= 10 rho=+0.75 top1_igual=True  top10_comum=10/10
+M Dsaccharalis  E3 n= 10 rho=+0.79 delta>0: conf=9 ipTM=7 mesmo_sinal=6
+M Cincludens    E1 n= 79 rho=+0.89 top1_igual=False top10_comum=7/10
+M Cincludens    E2 n= 10 rho=+0.44 top1_igual=True  top10_comum=10/10
+M Cincludens    E3 n= 10 rho=+0.83 delta>0: conf=9 ipTM=8 mesmo_sinal=9
+M Hvirescens    E1 n= 62 rho=+0.83 top1_igual=False top10_comum=6/10
+M Hvirescens    E2 n= 10 rho=+0.87 top1_igual=True  top10_comum=10/10
+M Hvirescens    E3 n= 10 rho=+0.98 delta>0: conf=5 ipTM=6 mesmo_sinal=9
+M Pxylostella   E1 n= 87 rho=+0.76 top1_igual=False top10_comum=3/10
+M Pxylostella   E2 n= 10 rho=+0.36 top1_igual=False top10_comum=10/10
+M Pxylostella   E3 n= 10 rho=+0.95 delta>0: conf=7 ipTM=5 mesmo_sinal=8
+M Agemmatalis   E1 n= 81 rho=+0.91 top1_igual=False top10_comum=7/10
+M Agemmatalis   E2 n= 10 rho=+0.64 top1_igual=False top10_comum=10/10
+M Agemmatalis   E3 n= 10 rho=+0.58 delta>0: conf=10 ipTM=9 mesmo_sinal=9
+
+Finalistas (posicao por confianca / por ipTM):
+  L/Sfrugiperda E1 GGHSE: conf #27  ipTM #30  (de 41)
+  L/Onubilalis E1 GQNDS: conf #1  ipTM #2  (de 65)
+  L/Onubilalis E2 GQNDS: conf #2  ipTM #2  (de 10)
+  L/Agemmatalis E1 GGKPGEP: conf #5  ipTM #14  (de 73)
+  L/Agemmatalis E1 NGGRPDAP: conf #6  ipTM #1  (de 73)
+  L/Agemmatalis E2 NGGRPDAP: conf #2  ipTM #1  (de 10)
+  L/Agemmatalis E2 GGKPGEP: conf #7  ipTM #7  (de 10)
+  M/Sfrugiperda E1 GGHSE: conf #3  ipTM #3  (de 41)
+  M/Sfrugiperda E2 GGHSE: conf #1  ipTM #5  (de 10)
+  M/Onubilalis E1 GQNDS: conf #5  ipTM #2  (de 65)
+  M/Onubilalis E2 GQNDS: conf #3  ipTM #2  (de 10)
+  M/Agemmatalis E1 GGKPGEP: conf #2  ipTM #3  (de 81)
+  M/Agemmatalis E1 NGGRPDAP: conf #26  ipTM #9  (de 81)
+  M/Agemmatalis E2 GGKPGEP: conf #2  ipTM #1  (de 10)
+AGREGADO E1: rho mediano +0.87 (min +0.69, max +0.95); top-1 igual em 1/16 especie x frente
+AGREGADO E2: rho mediano +0.69 (min +0.36, max +0.88); top-1 igual em 7/16 especie x frente
+AGREGADO E3: 157 candidatos; delta>0 por confianca 123, por ipTM 108; mesmo sinal em 136

@@ -1,0 +1,1507 @@
+{
+ "L/Sfrugiperda": {
+  "E1": {
+   "n": 41,
+   "spearman": 0.9367595818815333,
+   "top1_conf": "GGTSE",
+   "top1_iptm": "GENGGPG",
+   "top1_same": false,
+   "topk_overlap": 9,
+   "k": 10,
+   "finalists": {
+    "GGHSE": [
+     27,
+     30
+    ]
+   }
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.4545454545454545,
+   "top1_conf": "GPGGGTG",
+   "top1_iptm": "GENGGPG",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 9,
+   "delta_iptm_pos": 9,
+   "same_sign": 10,
+   "spearman": 0.9393939393939393,
+   "rows": [
+    {
+     "sequence": "GPGGGTG",
+     "delta_conf": 0.03115896516376071,
+     "delta_iptm": 0.0933872289127774,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTDTG",
+     "delta_conf": 0.054942014482286194,
+     "delta_iptm": 0.15494288404782608,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGTSE",
+     "delta_conf": 0.020374470286899204,
+     "delta_iptm": 0.054839759402804944,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GENGGPG",
+     "delta_conf": 0.022495562500423838,
+     "delta_iptm": 0.08862057940827472,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPDGGTG",
+     "delta_conf": 0.006671282980177162,
+     "delta_iptm": 0.005209612846374445,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GEDGSDG",
+     "delta_conf": 0.032715267605251674,
+     "delta_iptm": 0.1425281246503195,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PHIGPG",
+     "delta_conf": 0.012946205668979194,
+     "delta_iptm": 0.004970525370703749,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPDGGPG",
+     "delta_conf": 0.01578939490848119,
+     "delta_iptm": 0.06495002905527736,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TSGGPGGG",
+     "delta_conf": -0.009738286336262947,
+     "delta_iptm": -0.01794976790746039,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTSTG",
+     "delta_conf": 0.01370989878972384,
+     "delta_iptm": 0.07564351492457921,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Slitura": {
+  "E1": {
+   "n": 58,
+   "spearman": 0.8719123934910333,
+   "top1_conf": "GTPESNES",
+   "top1_iptm": "GTPESNES",
+   "top1_same": true,
+   "topk_overlap": 7,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.8181818181818182,
+   "top1_conf": "GISGS",
+   "top1_iptm": "QAPDFPTGPNNS",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 9,
+   "delta_conf_pos": 5,
+   "delta_iptm_pos": 5,
+   "same_sign": 9,
+   "spearman": 0.9833333333333333,
+   "rows": [
+    {
+     "sequence": "GISGS",
+     "delta_conf": 0.019667997625139044,
+     "delta_iptm": 0.10290192249748453,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QAPDFPTGPNNS",
+     "delta_conf": 0.01124926408131921,
+     "delta_iptm": 0.05714270273844402,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTPESNES",
+     "delta_conf": 0.03897457652621794,
+     "delta_iptm": 0.12564663473102777,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QSPDFPRPPGNS",
+     "delta_conf": -0.02585670550664254,
+     "delta_iptm": -0.06872690386242353,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DRPTSAP",
+     "delta_conf": -0.012364370293087457,
+     "delta_iptm": -0.05770388146241501,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QAPDFPTGPNQS",
+     "delta_conf": -0.011405928929646869,
+     "delta_iptm": -0.04548325141270948,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NSTETG",
+     "delta_conf": 0.03336544699139066,
+     "delta_iptm": 0.1096058593855963,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GITGG",
+     "delta_conf": 0.007409519619411942,
+     "delta_iptm": 0.013117567698160748,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DRPDSSP",
+     "delta_conf": -0.023511632283528705,
+     "delta_iptm": -0.0836965209907955,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Onubilalis": {
+  "E1": {
+   "n": 65,
+   "spearman": 0.855638111888112,
+   "top1_conf": "GQNDS",
+   "top1_iptm": "GSNIN",
+   "top1_same": false,
+   "topk_overlap": 7,
+   "k": 10,
+   "finalists": {
+    "GQNDS": [
+     1,
+     2
+    ]
+   }
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.8060606060606059,
+   "top1_conf": "GSNIN",
+   "top1_iptm": "GSNIN",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {
+    "GQNDS": [
+     2,
+     2
+    ]
+   }
+  },
+  "E3": {
+   "n": 9,
+   "delta_conf_pos": 7,
+   "delta_iptm_pos": 7,
+   "same_sign": 9,
+   "spearman": 0.8333333333333333,
+   "rows": [
+    {
+     "sequence": "GSNIN",
+     "delta_conf": 0.03064878119362735,
+     "delta_iptm": 0.12356993224885715,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GQNDS",
+     "delta_conf": 0.013170023759206062,
+     "delta_iptm": 0.07318922877311718,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GDNSD",
+     "delta_conf": 0.007756721973419145,
+     "delta_iptm": 0.0072878095838758705,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGGDSGGP",
+     "delta_conf": 0.018828431765238407,
+     "delta_iptm": 0.05905701054467094,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGINPGG",
+     "delta_conf": 0.020087844795650955,
+     "delta_iptm": 0.0701000716951159,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGINPGP",
+     "delta_conf": 0.01611287064022493,
+     "delta_iptm": 0.04976531532075679,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGINGGS",
+     "delta_conf": 0.019260974725087587,
+     "delta_iptm": 0.06953285336494441,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DITNPISTGG",
+     "delta_conf": -0.01023935741848414,
+     "delta_iptm": -0.0325595471594069,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGGGS",
+     "delta_conf": -0.018331552876366564,
+     "delta_iptm": -0.05319025450282622,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Dsaccharalis": {
+  "E1": {
+   "n": 70,
+   "spearman": 0.8862391741754877,
+   "top1_conf": "PTTTQT",
+   "top1_iptm": "GGDINPG",
+   "top1_same": false,
+   "topk_overlap": 7,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.7818181818181817,
+   "top1_conf": "PTTTQT",
+   "top1_iptm": "PTTTQT",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 9,
+   "delta_iptm_pos": 7,
+   "same_sign": 8,
+   "spearman": 0.9757575757575757,
+   "rows": [
+    {
+     "sequence": "PTTTQT",
+     "delta_conf": 0.042516055372026185,
+     "delta_iptm": 0.07414915031856961,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGDINPG",
+     "delta_conf": 0.03299155897564365,
+     "delta_iptm": 0.0632467826207479,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGIDG",
+     "delta_conf": 0.03612360027101291,
+     "delta_iptm": 0.07655346526039974,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DGNINGG",
+     "delta_conf": 0.03368106815550054,
+     "delta_iptm": 0.04866383737987945,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NPDGSG",
+     "delta_conf": 0.002740282482571077,
+     "delta_iptm": -0.0008462892638312347,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PTTTTT",
+     "delta_conf": 0.010392602284749364,
+     "delta_iptm": 0.029879040188259598,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "ISEETG",
+     "delta_conf": 0.010763630602094842,
+     "delta_iptm": 0.03320523897806793,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DGIGS",
+     "delta_conf": 0.00025816493564179144,
+     "delta_iptm": -0.018013887272940732,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SSGNTIDG",
+     "delta_conf": 0.012936328517066054,
+     "delta_iptm": 0.0406503538290659,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PTTDST",
+     "delta_conf": -0.018059787485334544,
+     "delta_iptm": -0.05376279883914514,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Cincludens": {
+  "E1": {
+   "n": 77,
+   "spearman": 0.8706293706293706,
+   "top1_conf": "STTDGG",
+   "top1_iptm": "SISQITSESS",
+   "top1_same": false,
+   "topk_overlap": 4,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.6363636363636362,
+   "top1_conf": "TDETG",
+   "top1_iptm": "HGPLPTNP",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 8,
+   "delta_iptm_pos": 6,
+   "same_sign": 8,
+   "spearman": 0.8909090909090909,
+   "rows": [
+    {
+     "sequence": "TDETG",
+     "delta_conf": 0.020684031645456957,
+     "delta_iptm": 0.06258412732018359,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "STTDGG",
+     "delta_conf": 0.039972790082295706,
+     "delta_iptm": 0.1038360602325864,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPSTG",
+     "delta_conf": 0.026508597532908018,
+     "delta_iptm": 0.0707771552933587,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TDNTG",
+     "delta_conf": 0.0024587048424614677,
+     "delta_iptm": -0.0002620405620998856,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NNGGG",
+     "delta_conf": 0.02463680638207333,
+     "delta_iptm": 0.06827551258934872,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "STGLPTNP",
+     "delta_conf": 0.011985394689771889,
+     "delta_iptm": -0.020487689309649837,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GEGGG",
+     "delta_conf": 0.01248259809282104,
+     "delta_iptm": 0.06427223682403571,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "HGPLPTNP",
+     "delta_conf": -0.033410823345184415,
+     "delta_iptm": -0.008639355500539181,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "LPGGG",
+     "delta_conf": -0.004387103186713315,
+     "delta_iptm": -0.053451516230901164,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPGTP",
+     "delta_conf": 0.0029237694210476617,
+     "delta_iptm": 0.023626189099417827,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Hvirescens": {
+  "E1": {
+   "n": 57,
+   "spearman": 0.8560409644801661,
+   "top1_conf": "GGPNPSS",
+   "top1_iptm": "GPHGIG",
+   "top1_same": false,
+   "topk_overlap": 8,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.5878787878787878,
+   "top1_conf": "GGPSPES",
+   "top1_iptm": "GGPSPES",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 8,
+   "delta_iptm_pos": 7,
+   "same_sign": 9,
+   "spearman": 0.8060606060606059,
+   "rows": [
+    {
+     "sequence": "GGPSPES",
+     "delta_conf": 0.06947001748614845,
+     "delta_iptm": 0.13992417322264783,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGPIG",
+     "delta_conf": 0.05580345259772401,
+     "delta_iptm": 0.13709107438723245,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NGGTT",
+     "delta_conf": 0.022254463036855077,
+     "delta_iptm": 0.03605128261778101,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPNPSS",
+     "delta_conf": 0.03462715281380546,
+     "delta_iptm": -0.00674171050389627,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSTS",
+     "delta_conf": 0.03273279931810158,
+     "delta_iptm": 0.08143709368175933,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NGSTT",
+     "delta_conf": 0.011810959710015223,
+     "delta_iptm": 0.032987425062391385,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PHGEG",
+     "delta_conf": -0.005161727799309568,
+     "delta_iptm": -0.03389354149500534,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PHGES",
+     "delta_conf": -0.004623026318020362,
+     "delta_iptm": -0.025422792964511443,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPHGIG",
+     "delta_conf": 0.012693818410237645,
+     "delta_iptm": 0.022357400258382176,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPHGPG",
+     "delta_conf": 0.0033277591069539314,
+     "delta_iptm": 0.020229653517405244,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Pxylostella": {
+  "E1": {
+   "n": 86,
+   "spearman": 0.6894570498608424,
+   "top1_conf": "GSGGPS",
+   "top1_iptm": "TSING",
+   "top1_same": false,
+   "topk_overlap": 4,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.5515151515151515,
+   "top1_conf": "GHHGGG",
+   "top1_iptm": "PTDSHSS",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 7,
+   "delta_iptm_pos": 6,
+   "same_sign": 9,
+   "spearman": 0.8666666666666665,
+   "rows": [
+    {
+     "sequence": "GHHGGG",
+     "delta_conf": 0.013186307748158876,
+     "delta_iptm": 0.05528539021809897,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GSGGPS",
+     "delta_conf": 0.036275786823696476,
+     "delta_iptm": 0.04428852796554561,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "HGGGGSG",
+     "delta_conf": -0.00013999541600540066,
+     "delta_iptm": -0.025568991237216565,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPGGPS",
+     "delta_conf": 0.0457676635848151,
+     "delta_iptm": 0.09005254374610039,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPGGPG",
+     "delta_conf": 0.03492872582541562,
+     "delta_iptm": 0.060835409164428755,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PTDSHSS",
+     "delta_conf": 0.016477204693688297,
+     "delta_iptm": 0.01807204087575287,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "ESING",
+     "delta_conf": 0.003092616134219739,
+     "delta_iptm": -0.040414967801835844,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPDISPE",
+     "delta_conf": 0.014980610211690282,
+     "delta_iptm": 0.004941247569190121,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGGHGG",
+     "delta_conf": -0.015820112493303062,
+     "delta_iptm": -0.05229757361941867,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "HGGGSGG",
+     "delta_conf": -2.9259257846359077e-05,
+     "delta_iptm": -0.01753153933419127,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "L/Agemmatalis": {
+  "E1": {
+   "n": 73,
+   "spearman": 0.909755646057016,
+   "top1_conf": "GTDES",
+   "top1_iptm": "NGGRPDAP",
+   "top1_same": false,
+   "topk_overlap": 6,
+   "k": 10,
+   "finalists": {
+    "GGKPGEP": [
+     5,
+     14
+    ],
+    "NGGRPDAP": [
+     6,
+     1
+    ]
+   }
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.7818181818181817,
+   "top1_conf": "GGSQSS",
+   "top1_iptm": "NGGRPDAP",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {
+    "NGGRPDAP": [
+     2,
+     1
+    ],
+    "GGKPGEP": [
+     7,
+     7
+    ]
+   }
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 10,
+   "delta_iptm_pos": 10,
+   "same_sign": 10,
+   "spearman": 0.5757575757575757,
+   "rows": [
+    {
+     "sequence": "GGSQSS",
+     "delta_conf": 0.02694733540217087,
+     "delta_iptm": 0.037603949175940565,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NGGRPDAP",
+     "delta_conf": 0.030048712094624785,
+     "delta_iptm": 0.06377123594284051,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTDEN",
+     "delta_conf": 0.045339572429656916,
+     "delta_iptm": 0.13779665728410084,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTSDG",
+     "delta_conf": 0.019693230258093997,
+     "delta_iptm": 0.082781442006429,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTDES",
+     "delta_conf": 0.006789798206753295,
+     "delta_iptm": 0.0075714376237657754,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGTDHT",
+     "delta_conf": 0.012069054444630911,
+     "delta_iptm": 0.0462012118763393,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGKPGEP",
+     "delta_conf": 0.019378632969326404,
+     "delta_iptm": 0.010149534543355099,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTSTTG",
+     "delta_conf": 0.009666683938768239,
+     "delta_iptm": 0.05341418981552137,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PGSDPDT",
+     "delta_conf": 0.01676741441090912,
+     "delta_iptm": 0.03327171670065987,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GSGDPDIP",
+     "delta_conf": 0.007433123058742996,
+     "delta_iptm": 0.03929509984122381,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Sfrugiperda": {
+  "E1": {
+   "n": 41,
+   "spearman": 0.8721254355400698,
+   "top1_conf": "GTSSG",
+   "top1_iptm": "GPGGGTG",
+   "top1_same": false,
+   "topk_overlap": 7,
+   "k": 10,
+   "finalists": {
+    "GGHSE": [
+     3,
+     3
+    ]
+   }
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.5393939393939393,
+   "top1_conf": "GGHSE",
+   "top1_iptm": "GGTST",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {
+    "GGHSE": [
+     1,
+     5
+    ]
+   }
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 6,
+   "delta_iptm_pos": 7,
+   "same_sign": 9,
+   "spearman": 0.8909090909090909,
+   "rows": [
+    {
+     "sequence": "GGHSE",
+     "delta_conf": 0.015116409460703584,
+     "delta_iptm": 0.037955768240822696,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GENGGPG",
+     "delta_conf": 0.02112896839777645,
+     "delta_iptm": 0.06143777569135034,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPDGGTG",
+     "delta_conf": -0.0023369908332824263,
+     "delta_iptm": -0.04524878395928278,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGTST",
+     "delta_conf": 0.02627027167214291,
+     "delta_iptm": 0.07922402752770319,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GINDSIG",
+     "delta_conf": -0.01003729104995732,
+     "delta_iptm": 0.0008474932776556532,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GENGGSG",
+     "delta_conf": 0.00681334866417771,
+     "delta_iptm": 0.07714039219750302,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTSTGSST",
+     "delta_conf": -0.012108520666758271,
+     "delta_iptm": -0.00874380005730524,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSGT",
+     "delta_conf": 0.028361299302842813,
+     "delta_iptm": 0.08774285382694669,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPGGGTG",
+     "delta_conf": 0.03253336085213554,
+     "delta_iptm": 0.08255205286873712,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTSSG",
+     "delta_conf": -0.01105728281868823,
+     "delta_iptm": -0.04713901016447275,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Slitura": {
+  "E1": {
+   "n": 58,
+   "spearman": 0.9513980743794027,
+   "top1_conf": "QAPDFPTGPNNS",
+   "top1_iptm": "DAPDFPTPPNNS",
+   "top1_same": false,
+   "topk_overlap": 9,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.8787878787878788,
+   "top1_conf": "QSPDFPNPPNNH",
+   "top1_iptm": "DAPDFPTPPNNS",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 9,
+   "delta_conf_pos": 8,
+   "delta_iptm_pos": 5,
+   "same_sign": 6,
+   "spearman": 0.4666666666666666,
+   "rows": [
+    {
+     "sequence": "QSPDFPNPPNNH",
+     "delta_conf": 0.02379590935177278,
+     "delta_iptm": -0.021770971351199764,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QAPDFPTGPNQS",
+     "delta_conf": 0.028719060950809117,
+     "delta_iptm": 0.0355307976404825,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QSPDFPNGPGQS",
+     "delta_conf": 0.008151879575517551,
+     "delta_iptm": -0.030162032445271714,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DAPDFPTPPNNS",
+     "delta_conf": 0.00874373118082683,
+     "delta_iptm": 0.04534640179740057,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DRPTSAP",
+     "delta_conf": 0.014418407281239887,
+     "delta_iptm": 0.031053245067596436,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QAPDFPTGPNNS",
+     "delta_conf": 0.01512040959464167,
+     "delta_iptm": -0.021113773187001583,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGGPSNSS",
+     "delta_conf": 0.020325287183125873,
+     "delta_iptm": 0.06857782006263724,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "QSPDFPRPPGNS",
+     "delta_conf": -0.01736276812023585,
+     "delta_iptm": -0.09569345712661748,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GRPTTAP",
+     "delta_conf": 0.009104881021711475,
+     "delta_iptm": 0.019985708263185353,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Onubilalis": {
+  "E1": {
+   "n": 65,
+   "spearman": 0.9142482517482516,
+   "top1_conf": "GGINPGG",
+   "top1_iptm": "GGPQGGGP",
+   "top1_same": false,
+   "topk_overlap": 8,
+   "k": 10,
+   "finalists": {
+    "GQNDS": [
+     5,
+     2
+    ]
+   }
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.8545454545454544,
+   "top1_conf": "HSQPGSPTGG",
+   "top1_iptm": "HSQPGSPTGG",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {
+    "GQNDS": [
+     3,
+     2
+    ]
+   }
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 6,
+   "delta_iptm_pos": 4,
+   "same_sign": 8,
+   "spearman": 0.7818181818181817,
+   "rows": [
+    {
+     "sequence": "HSQPGSPTGG",
+     "delta_conf": 0.039509371916452984,
+     "delta_iptm": 0.12318846583366394,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GSDSNG",
+     "delta_conf": 0.013615225421057864,
+     "delta_iptm": 0.01604307095209756,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GQNDS",
+     "delta_conf": 0.030679488182068004,
+     "delta_iptm": 0.18173827793863084,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPQGGGP",
+     "delta_conf": 0.013575222757127525,
+     "delta_iptm": 0.14654723935657088,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GSNIN",
+     "delta_conf": -0.007354899247487334,
+     "delta_iptm": -0.07261153459548952,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPDGGGP",
+     "delta_conf": 0.014000246259901261,
+     "delta_iptm": -0.04098982877201507,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGINPGG",
+     "delta_conf": 0.008491839302910753,
+     "delta_iptm": -0.02955433395173812,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DDHETGT",
+     "delta_conf": -0.002842626306745699,
+     "delta_iptm": -0.04410870075225837,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DISLPISTGG",
+     "delta_conf": -0.0035059359338549534,
+     "delta_iptm": -0.034353922473059684,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TISGST",
+     "delta_conf": -0.027063245243496348,
+     "delta_iptm": -0.09906878272692365,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Dsaccharalis": {
+  "E1": {
+   "n": 70,
+   "spearman": 0.868987840083982,
+   "top1_conf": "IYPETG",
+   "top1_iptm": "GIGSG",
+   "top1_same": false,
+   "topk_overlap": 5,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.7454545454545454,
+   "top1_conf": "GIGSG",
+   "top1_iptm": "GIGSG",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 9,
+   "delta_iptm_pos": 7,
+   "same_sign": 6,
+   "spearman": 0.7939393939393938,
+   "rows": [
+    {
+     "sequence": "GIGSG",
+     "delta_conf": 0.06050910419887967,
+     "delta_iptm": 0.20829946564303514,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DGING",
+     "delta_conf": 0.02223763995700412,
+     "delta_iptm": 0.05625837776396014,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "IYPETG",
+     "delta_conf": 0.024670741293165377,
+     "delta_iptm": 0.011516469054752121,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGNINGG",
+     "delta_conf": 0.04018788867526579,
+     "delta_iptm": 0.10310736232333706,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSIETG",
+     "delta_conf": 0.007115160094367079,
+     "delta_iptm": -0.029988551139831454,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGING",
+     "delta_conf": 0.024454102251264875,
+     "delta_iptm": 0.03241079648335776,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TEGETSTT",
+     "delta_conf": -0.006720632976955909,
+     "delta_iptm": 0.002114923795064172,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PTTTQT",
+     "delta_conf": 0.02332470946841758,
+     "delta_iptm": 0.007357258266872835,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGDINGG",
+     "delta_conf": 0.0023029141955904775,
+     "delta_iptm": -0.01882216135660797,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGIDG",
+     "delta_conf": 0.005881396929422911,
+     "delta_iptm": -0.020911122692955808,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Cincludens": {
+  "E1": {
+   "n": 79,
+   "spearman": 0.8855160662122687,
+   "top1_conf": "TDNTG",
+   "top1_iptm": "SGSTDIE",
+   "top1_same": false,
+   "topk_overlap": 7,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.4424242424242424,
+   "top1_conf": "PISQIDSGSR",
+   "top1_iptm": "PISQIDSGSR",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 9,
+   "delta_iptm_pos": 8,
+   "same_sign": 9,
+   "spearman": 0.8303030303030302,
+   "rows": [
+    {
+     "sequence": "PISQIDSGSR",
+     "delta_conf": 0.02998566097683375,
+     "delta_iptm": 0.03235056267844305,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SGSTDIE",
+     "delta_conf": 0.04177784257464934,
+     "delta_iptm": 0.1804654028680589,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSTDID",
+     "delta_conf": 0.039476841025882226,
+     "delta_iptm": 0.10260532167222758,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NNGGG",
+     "delta_conf": 0.024387580818600152,
+     "delta_iptm": 0.018586882617738443,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TDNTG",
+     "delta_conf": 0.02381134033203114,
+     "delta_iptm": 0.024310866329405156,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "STTTGG",
+     "delta_conf": 0.007089651955498599,
+     "delta_iptm": 0.03470668726497217,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GTDSSPT",
+     "delta_conf": 0.024727969699435803,
+     "delta_iptm": 0.07184167504310601,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TDNNG",
+     "delta_conf": -0.0065131439103021105,
+     "delta_iptm": -0.04411921501159666,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSDSE",
+     "delta_conf": 0.000656872325473401,
+     "delta_iptm": -0.009733320607079432,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SISNITSGSS",
+     "delta_conf": 0.02629561159345839,
+     "delta_iptm": 0.10630073017544217,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Hvirescens": {
+  "E1": {
+   "n": 62,
+   "spearman": 0.8284102641585456,
+   "top1_conf": "PGGGPGY",
+   "top1_iptm": "THSGSGS",
+   "top1_same": false,
+   "topk_overlap": 6,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.8666666666666665,
+   "top1_conf": "THSGSGS",
+   "top1_iptm": "THSGSGS",
+   "top1_same": true,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 5,
+   "delta_iptm_pos": 6,
+   "same_sign": 9,
+   "spearman": 0.9757575757575757,
+   "rows": [
+    {
+     "sequence": "THSGSGS",
+     "delta_conf": 0.02039269208908079,
+     "delta_iptm": 0.07236945099300807,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "NGGTT",
+     "delta_conf": 0.02535443041059704,
+     "delta_iptm": 0.07377968629201259,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PHGEA",
+     "delta_conf": 0.0245693855815462,
+     "delta_iptm": 0.05729535288280907,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DPSDGPGN",
+     "delta_conf": 0.017014246516757536,
+     "delta_iptm": 0.05190411673651796,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "DPSGGPGQ",
+     "delta_conf": -0.001818645000457697,
+     "delta_iptm": 0.03855072524812486,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPHGIG",
+     "delta_conf": 0.003956390751732819,
+     "delta_iptm": 0.01870618263880397,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PGGGPGY",
+     "delta_conf": -0.02679833173751822,
+     "delta_iptm": -0.04872574806213392,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PHGES",
+     "delta_conf": -0.01128191815482249,
+     "delta_iptm": -0.040548610024982,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "SSPENS",
+     "delta_conf": -0.022955040136973137,
+     "delta_iptm": -0.04723872939745577,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "TIGPSGS",
+     "delta_conf": -0.007282270325554618,
+     "delta_iptm": -0.02511738604969449,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Pxylostella": {
+  "E1": {
+   "n": 87,
+   "spearman": 0.7586206896551723,
+   "top1_conf": "GHHGGG",
+   "top1_iptm": "GQNGP",
+   "top1_same": false,
+   "topk_overlap": 3,
+   "k": 10,
+   "finalists": {}
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.35757575757575755,
+   "top1_conf": "GGGGH",
+   "top1_iptm": "GQNGP",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {}
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 7,
+   "delta_iptm_pos": 5,
+   "same_sign": 8,
+   "spearman": 0.9515151515151514,
+   "rows": [
+    {
+     "sequence": "GGGGH",
+     "delta_conf": 0.0025531543625724185,
+     "delta_iptm": 0.019175199667612608,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGHGGG",
+     "delta_conf": -0.008966530693901964,
+     "delta_iptm": -0.04341622193654382,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "HGGNGSG",
+     "delta_conf": 0.012129758463965468,
+     "delta_iptm": 0.027854514122009233,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GHHGGG",
+     "delta_conf": 0.0010430481698776584,
+     "delta_iptm": -0.019567190276251867,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GQNGP",
+     "delta_conf": 0.007652024428049686,
+     "delta_iptm": 0.02706393268373275,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGGHGG",
+     "delta_conf": -0.008639125029245909,
+     "delta_iptm": -0.057903896437750846,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "HGGGSGG",
+     "delta_conf": -0.0063224501079982565,
+     "delta_iptm": -0.048843700355953756,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSGGG",
+     "delta_conf": 0.001053338580661256,
+     "delta_iptm": -0.013182560602823856,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GSGGE",
+     "delta_conf": 0.01067979865603974,
+     "delta_iptm": 0.026135963863796685,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PSPDISPE",
+     "delta_conf": 0.01988556649949813,
+     "delta_iptm": 0.055668437480926425,
+     "n_decoys": 3
+    }
+   ]
+  }
+ },
+ "M/Agemmatalis": {
+  "E1": {
+   "n": 81,
+   "spearman": 0.9112466124661246,
+   "top1_conf": "GGSQSS",
+   "top1_iptm": "ITYPGEDPIENT",
+   "top1_same": false,
+   "topk_overlap": 7,
+   "k": 10,
+   "finalists": {
+    "GGKPGEP": [
+     2,
+     3
+    ],
+    "NGGRPDAP": [
+     26,
+     9
+    ]
+   }
+  },
+  "E2": {
+   "n": 10,
+   "spearman": 0.6363636363636362,
+   "top1_conf": "GGSQSS",
+   "top1_iptm": "GGKPGEP",
+   "top1_same": false,
+   "topk_overlap": 10,
+   "k": 10,
+   "finalists": {
+    "GGKPGEP": [
+     2,
+     1
+    ]
+   }
+  },
+  "E3": {
+   "n": 10,
+   "delta_conf_pos": 10,
+   "delta_iptm_pos": 9,
+   "same_sign": 9,
+   "spearman": 0.5757575757575757,
+   "rows": [
+    {
+     "sequence": "GGSQSS",
+     "delta_conf": 0.024244998561011366,
+     "delta_iptm": 0.02154417170418632,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGKPGEP",
+     "delta_conf": 0.020036645730336367,
+     "delta_iptm": 0.09084576235877151,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGSDHT",
+     "delta_conf": 0.018513688776228276,
+     "delta_iptm": 0.04635901318656077,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "HGTGSGP",
+     "delta_conf": 0.01461554103427476,
+     "delta_iptm": -0.0036832080947027945,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PGSSPSL",
+     "delta_conf": 0.030210117499033573,
+     "delta_iptm": 0.03324147595299609,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GAPGEIT",
+     "delta_conf": 0.023627848095364112,
+     "delta_iptm": 0.036210653516981384,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "IGTIGP",
+     "delta_conf": 0.018919577863481307,
+     "delta_iptm": 0.011370655894279436,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "PGSDPEW",
+     "delta_conf": 0.009776012102762799,
+     "delta_iptm": 0.01655117538240214,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GGPGEIT",
+     "delta_conf": 0.007902459303537945,
+     "delta_iptm": 0.011469037002987292,
+     "n_decoys": 3
+    },
+    {
+     "sequence": "GPGQSDAP",
+     "delta_conf": 0.0006871634059482101,
+     "delta_iptm": 0.009140688843197298,
+     "n_decoys": 3
+    }
+   ]
+  }
+ }
+}
