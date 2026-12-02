@@ -4,6 +4,8 @@ Decisão: reenquadrar o texto como **estudo computacional de priorização** (se
 
 Legenda: **[TEXTO]** só edição · **[CALC]** cálculo/análise com dados já existentes · **[MD]** depende das novas simulações · **[VERIFICAR]** não conferi no manuscrito, checar antes de escrever na carta.
 
+> **Status (02/12/2026, informado pelo usuário):** todas as questões dos revisores estão resolvidas, **exceto as que dependem da MD** (1.3, 1.5, 2.4, 2.5, 2.6 e a Fig. 8 nova). Não verifiquei as demais contra o manuscrito; o que foi feito por mim nesta sessão foi 2.3a (Boltz-2 x cristal) e 2.3b (ipTM, suplementar). Pacote da MD: `md_500ns_parceiro/`.
+
 ---
 
 ## 0. Especificação das simulações (enviar ao parceiro)
