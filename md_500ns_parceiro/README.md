@@ -36,7 +36,7 @@ Fluxo por peptídeo: monta o sistema e minimiza **uma vez** (`runs/<ID>/system/`
 
 1. **Barostato da equilibração NPT: C-rescale + `refcoord_scaling = com`** (nos 10 ns era Parrinello-Rahman). A produção segue com Parrinello-Rahman. Foi a correção que o projeto já tinha decidido aplicar na MD longa.
 2. **Saída: um quadro a cada 50 ps** (nos 10 ns era a cada 5 ps), sistema inteiro em `md.xtc`. Pedido do plano: ≥ 1 quadro/100 ps.
-3. N-terminal do peptídeo linear: `nterm = auto` (neutro em pH 10, como na campanha de pH do manuscrito). O primeiro resíduo Pro ficaria carregado, mas nenhum dos dois lineares começa com Pro.
+3. **N-terminal do peptídeo linear: neutro em pH 10 (`nterm = auto`).** Nos 10 ns do manuscrito os lineares usaram NH3+ nos dois pH (conferido nos `build_report.json`: nenhum com N-terminal neutro; a Seção 2.6 do manuscrito diz o mesmo). Aqui o N-terminal fica neutro porque o pKa do α-amino fica perto de 7,7 e o revisor 2 apontou isso (item m2). Isso muda a comparação direta com os 10 ns nos dois lineares; para manter o N-terminal carregado como antes, trocar `nterm="auto"` por `"charged"` em `scripts/prepare_system.sh`. Os dois cíclicos não têm extremidades.
 
 ## O que devolver
 
