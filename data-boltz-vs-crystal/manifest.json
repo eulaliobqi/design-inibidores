@@ -1,0 +1,79 @@
+{
+  "2PTC_BPTI": {
+    "pdb": "2PTC",
+    "receptor_chain": "E",
+    "ligand_chain": "I",
+    "role": "BPTI x tripsina bovina (molde dos subsitios)",
+    "release": "1980s",
+    "n_contacts_5A": 68,
+    "receptor_len": 223,
+    "ligand_len": 58,
+    "ligand_modeled": 58
+  },
+  "1SFI_SFTI1": {
+    "pdb": "1SFI",
+    "receptor_chain": "A",
+    "ligand_chain": "I",
+    "role": "SFTI-1 x tripsina bovina (molde dos subsitios)",
+    "release": "1999",
+    "n_contacts_5A": 57,
+    "receptor_len": 223,
+    "ligand_len": 14,
+    "ligand_modeled": 14
+  },
+  "1AVW_SKTI": {
+    "pdb": "1AVW",
+    "receptor_chain": "A",
+    "ligand_chain": "B",
+    "role": "SKTI x tripsina suina",
+    "release": "1997",
+    "n_contacts_5A": 71,
+    "receptor_len": 223,
+    "ligand_len": 177,
+    "ligand_modeled": 171
+  },
+  "1TAB_BBI": {
+    "pdb": "1TAB",
+    "receptor_chain": "E",
+    "ligand_chain": "I",
+    "role": "BBI (Phaseolus, dominio de ligacao a tripsina) x tripsina bovina",
+    "release": "1990s",
+    "n_contacts_5A": 65,
+    "receptor_len": 223,
+    "ligand_len": 82,
+    "ligand_modeled": 36
+  },
+  "8UO7_MVN": {
+    "pdb": "8UO7",
+    "receptor_chain": "A",
+    "ligand_chain": "C",
+    "role": "microviridina J desacetilada (peptideo ciclico de 12 aa) x tripsina bovina",
+    "release": "2024",
+    "n_contacts_5A": 63,
+    "receptor_len": 223,
+    "ligand_len": 13,
+    "ligand_modeled": 12
+  },
+  "8WK1_DZ21K": {
+    "pdb": "8WK1",
+    "receptor_chain": "C",
+    "ligand_chain": "D",
+    "role": "proteina semelhante a Kunitz de Durio x tripsina bovina",
+    "release": "2024",
+    "n_contacts_5A": 69,
+    "receptor_len": 223,
+    "ligand_len": 194,
+    "ligand_modeled": 182
+  },
+  "9CT1_M271": {
+    "pdb": "9CT1",
+    "receptor_chain": "A",
+    "ligand_chain": "B",
+    "role": "Kunitz-STI M271 x tripsina suina",
+    "release": "2025",
+    "n_contacts_5A": 68,
+    "receptor_len": 231,
+    "ligand_len": 195,
+    "ligand_modeled": 168
+  }
+}
