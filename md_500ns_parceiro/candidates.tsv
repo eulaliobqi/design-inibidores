@@ -1,0 +1,5 @@
+id	sequence	front	species	cyclic	nterm
+NGGRPDAP_L	NGGRPDAP	L	Anticarsia gemmatalis	no	auto
+GQNDS_L	GQNDS	L	Ostrinia nubilalis	no	auto
+GGHSE_M	GGHSE	M	Spodoptera frugiperda	yes	n/a
+GGKPGEP_M	GGKPGEP	M	Anticarsia gemmatalis	yes	n/a

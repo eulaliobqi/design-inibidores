@@ -1,0 +1,36 @@
+; md.mdp -- producao. nsteps = @NSTEPS@ (500 ns = 250000000 passos de 2 fs). Mesmo protocolo dos 10 ns do manuscrito
+; (CHARMM36, TIP3P, KCl 0,10 M, 300 K, Parrinello-Rahman), com saida mais densa: quadro a cada 50 ps.
+integrator   = md
+nsteps       = @NSTEPS@
+dt           = 0.002
+nstxout      = 0
+nstvout      = 0
+nstfout      = 0
+nstxout-compressed = 25000
+nstenergy    = 25000
+nstlog       = 25000
+continuation = yes
+constraint_algorithm = lincs
+constraints  = h-bonds
+cutoff-scheme = Verlet
+nstlist      = 10
+rcoulomb     = 1.2
+vdwtype      = Cut-off
+vdw-modifier = Force-switch
+rvdw-switch  = 1.0
+rvdw         = 1.2
+DispCorr     = no
+coulombtype  = PME
+pme_order    = 4
+fourierspacing = 0.16
+tcoupl       = V-rescale
+tc-grps      = Protein Non-Protein
+tau_t        = 0.1  0.1
+ref_t        = 300  300
+pcoupl       = Parrinello-Rahman
+pcoupltype   = isotropic
+tau_p        = 2.0
+ref_p        = 1.0
+compressibility = 4.5e-5
+pbc          = xyz
+gen_vel      = no
