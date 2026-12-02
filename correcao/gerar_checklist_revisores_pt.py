@@ -48,7 +48,7 @@ PT = {
   ["A Seção 3.3 já explica pares sequência–alvo e 445/461 distintas", "Usar 'sequence-target pairs' no resumo, na Fig. 3 e na Tabela", "Repetir a correspondência na legenda da Fig. 3"]),
  "R1.7": ("12,2 contra -12,2; rótulos '0./0.4' cortados nas Figs. 5 e 7",
   "corrijam erros de digitação e de sinal (12,2 vs. −12,2 kcal mol⁻¹; rótulos '0./0.4' cortados nas Figuras 5 e 7).",
-  "Conferimos todos os valores e sinais: as energias livres do PRODIGY e do MM-GBSA são reportadas como números negativos em todo o texto, e o valor mais negativo do PRODIGY é −12,2 kcal/mol. As Figuras 5–7 foram regeneradas com rótulos de eixo em formato fixo e sem legendas cortadas.",
+  "[confirmar depois da busca por valores sem sinal] Conferimos todos os valores e sinais: as energias livres de ligação são reportadas como números negativos em todo o texto (o valor mais negativo do conjunto em pH 8,2 é −12,2 kcal/mol). As Figuras 5–7 foram regeneradas com rótulos de eixo em formato fixo e sem legendas cortadas.",
   ["Texto: só '-12,2' (2 ocorrências, ambas com sinal)", "Procurar '12,2' sem sinal em tabelas e material suplementar", "Fig. 5C: legenda 'passes/fails' cortada", "Fig. 7A: rótulos NGGRPDAP/GGKPGEP sobrepostos",
    "Fig. 6A: 'ρ = -0.60' com hífen (usar o sinal de menos)", "Não reproduzi os rótulos '0./0.4'; refazer com formato fixo de casas decimais"]),
  "R2.1": ("Papel dos inibidores naturais pouco claro",
@@ -59,7 +59,7 @@ PT = {
   "2. Na Seção 2.3, os autores mencionam que o ProteinMPNN foi executado permitindo o redesenho da sequência do receptor, embora apenas as sequências de peptídeos resultantes tenham sido mantidas. Não entendo a justificativa dessa decisão, já que os peptídeos poderiam ser otimizados para resíduos do receptor que não existem nos alvos reais. Os autores devem justificar por que a sequência do receptor não foi mantida fixa.",
   "Na etapa generativa, o ProteinMPNN foi executado sobre o complexo do RFdiffusion sem fixar a cadeia do receptor; assim, as duas cadeias foram redesenhadas e só a cadeia do peptídeo foi mantida. Todos os candidatos foram depois redobrados com o Boltz-2 usando a sequência nativa do receptor, de modo que o redesenho do receptor não entra nos escores reportados. Como teste de sensibilidade, repetimos o desenho de sequências com o receptor fixo nos quatro esqueletos finais (500 sequências por esqueleto, contra 30 na rodada original). Com o receptor fixo, o ProteinMPNN não regenerou três dos quatro peptídeos finais (NGGRPDAP, GQNDS e GGKPGEP estiveram ausentes das 500 amostras) e regenerou o GGHSE em 241 de 500; as distribuições de aminoácidos por posição diferiram (distância de Jensen–Shannon média de 0,31 a 0,37). Redobramos com o Boltz-2, usando o receptor nativo, cada peptídeo final e as dez melhores sequências novas do seu esqueleto. Os peptídeos finais ficaram em 1º, 1º, 3º e 3º entre 11 pela confiança (NGGRPDAP, GQNDS, GGHSE, GGKPGEP) e em 2º, 1º, 5º e 1º pelo ipTM. As alternativas desenhadas com o receptor fixo pontuaram de forma comparável e, em dois esqueletos (GGHSE, GGKPGEP), algumas pontuaram mais que o peptídeo final. Como os peptídeos finais foram originalmente escolhidos por escore alto do Boltz-2 e as novas sequências pelo escore do ProteinMPNN, a comparação favorece os peptídeos finais, e as novas sequências não passaram pelo critério de clivagem. Concluímos que o redesenho do receptor mudou quais sequências foram amostradas, mas não o nível dos escores do Boltz-2: os peptídeos finais não parecem artefatos de resíduos do receptor ausentes dos alvos, mas também não são claramente os melhores.",
   ["Confirmado: FASTA original 'fixed_chains=[], designed_chains=[A,B]'; YAML do Boltz-2 com receptor nativo (conferido só no NGGRPDAP)", "Teste com receptor fixo rodado (cabeçalho novo: fixed_chains=['A']); atenção: 500 sequências no novo contra 30 no original",
-   "Resultados do Boltz-2 prontos (data-sens-receptor-fixo/; 4 esqueletos x 11 sequências x 15 predições)", "Conferir o YAML dos outros 3 finalistas", "Frase nos Métodos 2.4 e tabela suplementar SZ"]),
+   "Resultados do Boltz-2 prontos (data-sens-receptor-fixo/; 4 esqueletos x 11 sequências x 15 predições)", "Conferir o YAML dos outros 3 finalistas", "Frase nos Métodos 2.3 (onde está o ProteinMPNN) e tabela suplementar SZ"]),
  "R2.3a": ("O Boltz-2 reproduz os modos de ligação experimentais?",
   "3. Como existem estruturas experimentais de vários complexos inibidor natural–tripsina, os autores devem avaliar se o Boltz-2 reproduz os modos de ligação observados experimentalmente.",
   "Quatro dos sete complexos testados (2PTC, 1SFI, 1AVW, 1TAB) foram liberados antes do corte de treino do Boltz-2 e, portanto, provavelmente fazem parte dos dados de treino; três foram reproduzidos (DockQ 0,94–0,98), o que mostra recordação de modos de ligação conhecidos, enquanto o 1TAB não foi (DockQ 0,05). Em três complexos liberados depois, o modelo de maior ranking foi de qualidade média em dois (8UO7, 8WK1; DockQ 0,65 e 0,67) e incorreto em um (9CT1; DockQ 0,05), embora uma pose correta estivesse entre os seus 15 modelos (melhor DockQ 0,90). Por isso tratamos as poses do Boltz-2 como hipóteses a serem testadas por dinâmica molecular (Tabela Suplementar SX).",
@@ -67,8 +67,8 @@ PT = {
    "Trocar 1AVU por 1AVW na análise de pose (1AVU = inibidor livre)", "Investigar o P1 'n/d' do 8WK1 e do 9CT1", "Colar o texto nos Métodos e na Discussão"]),
  "R2.3b": ("Por que confidence score e não ipTM",
   "Além disso, considerando o bom desempenho do ipTM na calibração, não está claro por que o escore de confiança global foi priorizado na seleção de candidatos, particularmente dada a grande diferença de tamanho entre os receptores e os peptídeos desenhados.",
-  "O escore de confiança é 0,8 x pLDDT do complexo + 0,2 x ipTM (verificado em nossas saídas); portanto, é dominado pelo receptor, que é muito maior que o peptídeo. Por isso reordenamos todos os candidatos pelo ipTM usando as predições já existentes (Tabela Suplementar SY). Os dois escores são correlacionados (Spearman mediano 0,87 entre todos os candidatos resistentes; 0,69 entre os dez melhores por espécie), mas escolhem o mesmo candidato de topo em poucos casos (top-1 idêntico em 1 de 16 combinações espécie–frente na triagem e em 7 de 16 entre os dez melhores). Os quatro candidatos finais permanecem entre os cinco primeiros pelo ipTM nas frentes em que foram selecionados. O sinal da diferença pareada concordou em 87% dos candidatos (136 de 157). No benchmark de cristais (7 complexos), o modelo de maior ipTM estava correto em dois casos em que o de maior confiança não estava (1TAB, 9CT1), embora o n seja pequeno. Mantemos o ranking original e reportamos as duas métricas.",
-  ["Reordenação feita (scripts/rerank_iptm.py; correcao/ranking_iptm/)", "ipTM 10/10 na calibração conferido na Tabela 2 (margem mínima 0,005, SKTI com S. frugiperda)", "Tabela suplementar SY (usar os CSV)",
+  "O escore de confiança é 0,8 x pLDDT do complexo + 0,2 x ipTM (verificado em nossas saídas); portanto, é dominado pelo receptor, que é muito maior que o peptídeo. Por isso reordenamos todos os candidatos pelo ipTM usando as predições já existentes (Tabela Suplementar SY). Os dois escores são correlacionados (mediana, nas 16 combinações espécie–frente, do Spearman de cada combinação: 0,87 entre todos os candidatos resistentes; 0,69 entre os dez melhores por espécie), mas escolhem o mesmo candidato de topo em poucos casos (top-1 idêntico em 1 de 16 combinações espécie–frente na triagem e em 7 de 16 entre os dez melhores). Os quatro candidatos finais permanecem entre os cinco primeiros pelo ipTM nas frentes em que foram selecionados. O sinal da diferença pareada concordou em 87% dos candidatos (136 de 157). No benchmark de cristais (7 complexos), o modelo de maior ipTM foi melhor que o de maior confiança em dois casos (1TAB, DockQ 0,05 para 0,53, aceitável; 9CT1, 0,05 para 0,87, alta), semelhante em quatro (diferença de 0,02 ou menos) e pior em um (8UO7, 0,65 para 0,54); logo, o ipTM não é uniformemente superior, e o n é pequeno. Mantemos o ranking original e reportamos as duas métricas.",
+  ["Reordenação feita (scripts/rerank_iptm.py; correcao/ranking_iptm/)", "ipTM 10/10 na calibração conferido na Tabela 2 (margem mínima 0,005, SKTI com S. frugiperda)", "Números recalculados a partir de outputs/rerank_iptm/summary.txt (medianas, 1/16 e 7/16, 157, 136, 123 contra 108) e de results.csv (DockQ por critério)", "Não citar a sobreposição top-10 da E2 (10/10 por construção)", "Tabela suplementar SY (usar os CSV)",
    "Decisão tomada: o ranking do manuscrito não muda; ipTM como análise de sensibilidade"]),
  "R2.4": ("MD de 10 ns insuficiente; réplicas, convergência, H-bonds, contatos, clusters, estruturas representativas",
   "4. Minha principal preocupação são as simulações de MD. Embora 10 ns possam ser aceitáveis para a triagem inicial de 48 complexos, considero esse tempo insuficiente para a caracterização dos candidatos finais. Isso é particularmente relevante porque os próprios autores observaram diferenças consideráveis entre réplicas e forte dependência da geometria inicial de ligação. Considerando que o estudo é inteiramente computacional e que apenas quatro peptídeos foram selecionados, sugiro fortemente simulações de MD mais longas (por exemplo, pelo menos 100 ns) com três réplicas independentes por condição e avaliação da convergência. Também deve ser feita uma análise mais detalhada das interações intermoleculares, incluindo ocupâncias de ligações de hidrogênio, contatos por resíduo e clusterização conformacional. Estruturas representativas obtidas das trajetórias devem ser apresentadas, em vez de mostrar apenas as predições iniciais do Boltz-2.",
@@ -86,7 +86,7 @@ PT = {
  "R2.7": ("Comparar com estudos de design de novo de peptídeos inibidores",
   "7. A Discussão deve incluir uma comparação mais abrangente com estudos anteriores que aplicaram estratégias de design de novo a peptídeos inibidores. Em particular, seria interessante comparar as características estruturais, os modos de ligação e as interações dos peptídeos propostos com os relatados em estudos semelhantes, especialmente os apoiados por validação experimental. Isso ajudaria a estabelecer a novidade e as limitações do presente trabalho.",
   "Acrescentamos à Discussão um parágrafo comparando nossa abordagem com estudos recentes de design de novo de ligantes e macrociclos que incluem validação experimental (Cao et al., 2022; Bennett et al., 2023; Bhardwaj et al., 2022; Pacesa et al., 2025; Rettie et al., 2025). Esses estudos mediram a ligação experimentalmente, enquanto o nosso não; alvos e tamanhos dos ligantes também diferem, de modo que suas taxas de sucesso não podem ser transferidas para os nossos candidatos. [Ajustar depois de ler os artigos.]",
-  ["4 referências verificadas no Crossref (existem, com DOI e metadados)", "Ler os 4 artigos e confirmar o que cada um validou experimentalmente", "Buscar estudos mais próximos (peptídeos desenhados contra proteases, com Ki)",
+  ["4 referências verificadas no Crossref (existem, com DOI e metadados); Rettie 2025 já está no manuscrito e não foi checada por mim", "Ler os 4 artigos e confirmar o que cada um validou experimentalmente", "Buscar estudos mais próximos (peptídeos desenhados contra proteases, com Ki)",
    "Escrever o parágrafo e inserir as referências; rodar o cruzamento citações x referências"]),
  "m1": ("Itálico nas espécies da Fig. 8",
   "1. Na Figura 8, os nomes científicos das espécies devem estar em itálico.",
@@ -132,13 +132,23 @@ def para(cell, text, bold=False, italic=False, size=None, color=None):
     p.paragraph_format.space_after = Pt(2)
 
 
-t = doc.add_paragraph(); r = t.add_run("Checklist de resposta aos revisores (versão em português)"); r.bold = True; r.font.size = Pt(18)
+t = doc.add_paragraph(); r = t.add_run("Checklist de resposta aos revisores (versão final em português, auditada)"); r.bold = True; r.font.size = Pt(18)
 doc.add_paragraph("Manuscrito Frontiers 2051827 (major revision). Para cada item: pergunta do revisor em texto literal (inglês) e tradução livre; resposta proposta em português; tarefas como lista de verificação.")
 p = doc.add_paragraph(); p.add_run("Legenda das caixas: ").bold = True
 p.add_run(f"{D} feito e verificado   {P} parcial   {N} pendente.  ")
 p.add_run("Estado verificado em 02/12/2026 contra 2051827_Manuscript - R1.docx e contra o .odt de trabalho de 02/11 (nenhum dos dois já traz as respostas).").italic = True
 p = doc.add_paragraph(); p.add_run("Atenção: ").bold = True
 p.add_run("(1) A carta ao periódico deve ir em inglês; use a versão EN (Checklist_Revisores_Eulalio.docx). Esta versão em português serve para leitura e conferência. (2) As respostas estão redigidas para valer depois que a alteração correspondente for aplicada no manuscrito; os trechos entre [colchetes] dependem de resultados que ainda não existem (MD de 500 ns e resultado do teste 2.2). Nada aqui deve ir à carta antes disso. (3) As traduções das perguntas dos revisores são livres; o texto oficial é o original em inglês.")
+
+doc.add_heading("Auditoria (02/12/2026)", level=2)
+ta = doc.add_table(rows=1, cols=3); ta.style = "Light Grid Accent 1"
+for c, h in zip(ta.rows[0].cells, ["Afirmação", "Como foi checada", "Resultado"]):
+    c.text = ""; para(c, h, bold=True, size=9)
+for a_, b_, c_ in AUD:
+    r_ = ta.add_row().cells
+    for c, tx in zip(r_, (a_, b_, c_)):
+        c.text = ""; para(c, tx, size=9, bold=(tx.isupper()))
+widths(ta, [7.2, 7.2, 2.8])
 
 doc.add_heading("Resumo", level=2)
 tb = doc.add_table(rows=1, cols=4); tb.style = "Light Grid Accent 1"
@@ -167,7 +177,7 @@ for iid, _title, state, _resp, tasks, ev in I:
     para(a, "Evidência / arquivo", bold=True, size=9); shade(a, "DEEAF6"); para(b, ev, size=9)
     widths(tb, [3.2, 14.0])
 
-out = ROOT / "Checklist_Revisores_Eulalio_PT.docx"
+out = ROOT / "Checklist_Revisores_Eulalio_PT_FINAL.docx"
 try:
     doc.save(out)
 except PermissionError:   # arquivo aberto no Word: salva ao lado, sem forcar

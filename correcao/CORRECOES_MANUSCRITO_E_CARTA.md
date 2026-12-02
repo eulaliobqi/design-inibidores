@@ -100,7 +100,7 @@ Distância de Jensen–Shannon média por posição entre os dois conjuntos: 0,3
 
 Conclusão para a carta: os finalistas não parecem artefato de resíduos do receptor que não existem nos alvos, porque o Boltz-2 os re-dobra com a sequência nativa e eles pontuam entre os melhores das alternativas, mas **também não são claramente melhores que as alternativas geradas com receptor fixo**. Isso reforça enquadrar a lista como priorização e não como "os melhores".
 
-Texto de Métodos proposto (2.4): "In the generative step, ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned; only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the scores. As a sensitivity test, we repeated the sequence design with the receptor fixed (500 sequences per backbone, versus 30 in the original run) (Supplementary Table SZ)."
+Texto de Métodos proposto (2.3, onde está o ProteinMPNN): "In the generative step, ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned; only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the scores. As a sensitivity test, we repeated the sequence design with the receptor fixed (500 sequences per backbone, versus 30 in the original run) (Supplementary Table SZ)."
 
 ## 10. Item 2.3a: Boltz-2 contra cristais (com ressalva nova)
 

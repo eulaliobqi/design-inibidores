@@ -90,7 +90,7 @@ I = [
   [(D, "Seção 3.3 já explica pares sequência-alvo e 445/461 distintas"), (N, "Usar 'sequence-target pairs' no abstract, Fig. 3 e Tabela"), (N, "Repetir a correspondência na legenda da Fig. 3")],
   "R1 Seção 3.3; .odt traz também 'nested rather than a partition' nos Métodos."),
  ("R1.7", "12,2 contra -12,2; rótulos '0./0.4' cortados nas Figs. 5 e 7", N,
-  "We checked all values and signs: PRODIGY and MM-GBSA free energies are reported as negative numbers throughout, and the most negative PRODIGY value is -12.2 kcal/mol. Figures 5-7 were regenerated with fixed-format tick labels and without clipped legends.",
+  "[confirm after the search for unsigned values] We checked all values and signs: binding free energies are reported as negative numbers throughout (the most negative value in the pH 8.2 set is -12.2 kcal/mol). Figures 5-7 were regenerated with fixed-format tick labels and without clipped legends.",
   [(D, "Texto: só '-12,2' (2 ocorrências, ambas com sinal)"), (N, "Procurar '12,2' sem sinal em tabelas e material suplementar"), (N, "Fig. 5C: legenda 'passes/fails' cortada"), (N, "Fig. 7A: rótulos NGGRPDAP/GGKPGEP sobrepostos"),
    (N, "Fig. 6A: 'ρ = -0.60' com hífen (usar o sinal de menos)"), (N, "Não reproduzi os rótulos '0./0.4'; refazer com formato fixo de casas decimais")],
   "Figuras vistas nas imagens do R1."),
@@ -101,7 +101,7 @@ I = [
  ("R2.2", "Por que o receptor foi redesenhado no ProteinMPNN", P,
   "In the generative step ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned and only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the reported scores. As a sensitivity test we repeated the sequence design with the receptor fixed on the four final backbones (500 sequences per backbone, versus 30 in the original run). With the receptor fixed, ProteinMPNN did not regenerate three of the four final peptides (NGGRPDAP, GQNDS and GGKPGEP were absent from all 500 samples) and regenerated GGHSE in 241 of 500; position-wise amino-acid distributions differed (mean Jensen-Shannon distance 0.31-0.37). We re-folded with Boltz-2, using the native receptor, each final peptide and the ten best new sequences of its backbone. The final peptides ranked 1st, 1st, 3rd and 3rd of 11 by confidence (NGGRPDAP, GQNDS, GGHSE, GGKPGEP) and 2nd, 1st, 5th and 1st by ipTM. Alternatives designed with the fixed receptor scored comparably, and for two backbones (GGHSE, GGKPGEP) some scored higher than the final peptide. Because the final peptides were originally selected for high Boltz-2 scores whereas the new sequences were chosen by ProteinMPNN score, this comparison favours the final peptides, and the new sequences were not filtered by the cleavage criterion. We conclude that redesigning the receptor changed which sequences were sampled but not the level of Boltz-2 scores: the final peptides do not appear to be artefacts of receptor residues absent from the targets, but they are also not uniquely best.",
   [(D, "Confirmado: FASTA original 'fixed_chains=[], designed_chains=[A,B]'; YAML do Boltz-2 com receptor nativo (conferido só no NGGRPDAP)"), (D, "Teste com receptor fixo rodado (cabeçalho novo: fixed_chains=['A']); atenção: 500 sequências no novo contra 30 no original"),
-   (D, "Resultados do Boltz-2 prontos (data-sens-receptor-fixo/; 4 esqueletos x 11 sequencias x 15 predições)"), (N, "Conferir o YAML dos outros 3 finalistas"), (N, "Frase nos Métodos 2.4 e tabela suplementar SZ")],
+   (D, "Resultados do Boltz-2 prontos (data-sens-receptor-fixo/; 4 esqueletos x 11 sequencias x 15 predições)"), (N, "Conferir o YAML dos outros 3 finalistas"), (N, "Frase nos Métodos 2.3 (onde está o ProteinMPNN) e tabela suplementar SZ")],
   "scripts/sens_receptor_fixo.py; data-sens-receptor-fixo/ (resultados no repositório); CORRECOES §9."),
  ("R2.3a", "O Boltz-2 reproduz os modos de ligação experimentais?", P,
   "Four of the seven complexes tested (2PTC, 1SFI, 1AVW, 1TAB) were released before the Boltz-2 training cutoff and are therefore likely part of its training data; three were reproduced (DockQ 0.94-0.98), which shows recall of known binding modes, while 1TAB was not (DockQ 0.05). On three complexes released afterwards, the top-ranked model was of medium quality for two (8UO7, 8WK1; DockQ 0.65 and 0.67) and incorrect for one (9CT1; DockQ 0.05), although a correct pose was present among its 15 models (best DockQ 0.90). We therefore treat Boltz-2 poses as hypotheses to be tested by molecular dynamics (Supplementary Table SX).",
@@ -109,9 +109,9 @@ I = [
    (N, "Trocar 1AVU por 1AVW na análise de pose (1AVU = inibidor livre)"), (N, "Investigar o P1 'n/d' do 8WK1 e 9CT1"), (N, "Colar o texto nos Métodos e na Discussão")],
   "correcao/RESPOSTA_2.3a_Boltz_vs_cristal.md."),
  ("R2.3b", "Por que confidence score e não ipTM", P,
-  "The confidence score is 0.8 x complex pLDDT + 0.2 x ipTM (verified in our outputs), so it is dominated by the receptor, which is much larger than the peptide. We therefore re-ranked all candidates by ipTM using the existing predictions (Supplementary Table SY). The two scores are correlated (median Spearman 0.87 over all resistant candidates; 0.69 among the top ten per species) but select the same top candidate in few cases (top-1 identical in 1 of 16 species-track combinations at the screening stage and 7 of 16 among the top ten). The four final candidates remain within the top five by ipTM in the tracks where they were selected. The sign of the paired difference agreed in 87% of candidates (136 of 157). In the crystal benchmark (7 complexes) the model with the highest ipTM was correct in two cases where the highest-confidence model was not (1TAB, 9CT1), although n is small. We keep the original ranking and report both metrics.",
+  "The confidence score is 0.8 x complex pLDDT + 0.2 x ipTM (verified in our outputs), so it is dominated by the receptor, which is much larger than the peptide. We therefore re-ranked all candidates by ipTM using the existing predictions (Supplementary Table SY). The two scores are correlated (median across the 16 species-track combinations of the per-combination Spearman: 0.87 over all resistant candidates; 0.69 among the top ten per species) but select the same top candidate in few cases (top-1 identical in 1 of 16 species-track combinations at the screening stage and 7 of 16 among the top ten). The four final candidates remain within the top five by ipTM in the tracks where they were selected. The sign of the paired difference agreed in 87% of candidates (136 of 157). In the crystal benchmark (7 complexes) the model with the highest ipTM was better than the highest-confidence model in two cases (1TAB, DockQ 0.05 to 0.53, acceptable; 9CT1, 0.05 to 0.87, high), similar in four (differences of 0.02 or less) and worse in one (8UO7, 0.65 to 0.54), so ipTM is not uniformly superior and n is small. We keep the original ranking and report both metrics.",
   [(D, "Reranking feito (scripts/rerank_iptm.py; correcao/ranking_iptm/)"), (D, "ipTM 10/10 na calibração conferido na Tabela 2 (margem mínima 0,005, SKTI com S. frugiperda)"),
-   (N, "Tabela suplementar SY (usar os CSV)"), (N, "Decisão tomada: ranking do manuscrito não muda; ipTM como análise de sensibilidade")],
+   (D, "Números recalculados a partir de outputs/rerank_iptm/summary.txt (medianas, 1/16 e 7/16, 157, 136, 123 contra 108) e de results.csv (DockQ por critério)"), (N, "Não citar a sobreposição top-10 da E2 (10/10 por construção)"), (N, "Tabela suplementar SY (usar os CSV)"), (N, "Decisão tomada: ranking do manuscrito não muda; ipTM como análise de sensibilidade")],
   "correcao/RESPOSTA_2.3b_ipTM.md; correcao/ranking_iptm/."),
  ("R2.4", "MD de 10 ns insuficiente; replicatas, convergência, H-bonds, contatos, clusters, estruturas representativas", N,
   "[to be completed after the simulations] We performed three independent 500 ns replicas for each of the four candidates and report: peptide and complex RMSD, anchor-Asp189 distance, S1 occupancy per block, convergence (block analysis and between-replica differences), hydrogen-bond occupancies, residue-level contact maps, and conformational clustering. Figure 8 now shows the representative structures of the main clusters; the initial Boltz-2 poses are shown as a secondary panel.",
@@ -128,7 +128,7 @@ I = [
   "Plano seção 0; GORE não está no pacote."),
  ("R2.7", "Comparar com estudos de design de novo de peptídeos inibidores", N,
   "We added a paragraph to the Discussion comparing our approach with recent de novo binder and macrocycle design studies that include experimental validation (Cao et al., 2022; Bennett et al., 2023; Bhardwaj et al., 2022; Pacesa et al., 2025; Rettie et al., 2025). Those studies measured binding experimentally, whereas ours does not; targets and binder sizes also differ, so their success rates cannot be transferred to our candidates. [Adjust after reading the papers.]",
-  [(D, "4 referências verificadas no Crossref (existem, com DOI e metadados)"), (N, "Ler os 4 artigos e confirmar o que cada um validou experimentalmente"), (N, "Buscar estudos mais próximos (peptídeos desenhados contra proteases, com Ki)"),
+  [(D, "4 referências verificadas no Crossref (existem, com DOI e metadados); Rettie 2025 já está no manuscrito e não foi checada por mim"), (N, "Ler os 4 artigos e confirmar o que cada um validou experimentalmente"), (N, "Buscar estudos mais próximos (peptídeos desenhados contra proteases, com Ki)"),
    (N, "Escrever o parágrafo e inserir as referências; rodar o cruzamento citações x referências")],
   "CORRECOES §12. Cao 10.1038/s41586-022-04654-9; Bennett 10.1038/s41467-023-38328-5; Bhardwaj 10.1016/j.cell.2022.07.019; Pacesa 10.1038/s41586-025-09429-6."),
  ("m1", "Itálico nas espécies da Fig. 8", N,
@@ -142,6 +142,22 @@ I = [
  ("m3", "Declarar a omissão de entropia no MM-GBSA nos Métodos", N,
   "We now state in Methods 2.6 that MM-GBSA and PRODIGY free energies do not include the conformational entropy of the peptide, which may bias the comparison between flexible linear and cyclic peptides; the values are used as relative descriptors only.",
   [(D, "Confirmado: a entropia só aparece na Discussão no R1"), (N, "Colar a frase nos Métodos 2.6")], "CORRECOES §4."),
+]
+
+AUD = [
+ ("Escore de confiança = 0,8 x pLDDT + 0,2 x ipTM", "Recalculado em 2PTC no results.csv", "confirmado"),
+ ("2.3a: DockQ do modelo de topo (0,98; 0,98; 0,94; 0,05; 0,65; 0,67; 0,05) e melhor do 9CT1 (0,90)", "Recalculado de data-boltz-vs-crystal/results.csv", "confirmado"),
+ ("2.3b: medianas 0,87 e 0,69; top-1 igual 1/16 e 7/16; 157 candidatos; mesmo sinal 136 (87%); Δ>0 123 x 108", "Recalculado de outputs/rerank_iptm/summary.txt", "confirmado"),
+ ("2.3b: frase 'ipTM acertou 1TAB e 9CT1'", "Com ipTM o 1TAB dá DockQ 0,53 (aceitável, não correto) e o 8UO7 piora (0,65 para 0,54); a frase omitia isso", "CORRIGIDO"),
+ ("2.2: posições (1º/1º/3º/3º por confiança; 2º/1º/5º/1º por ipTM), 241/500, JS 0,31-0,37", "Recalculado de data-sens-receptor-fixo/summary.txt e results.json", "confirmado"),
+ ("2.2: 500 sequências no teste contra 30 no original", "Contado nos arquivos; texto antigo dizia 'mesmos parâmetros'", "CORRIGIDO"),
+ ("2.2: seção dos Métodos para a frase nova", "O ProteinMPNN está na Seção 2.3 do manuscrito (e não na 2.4)", "CORRIGIDO"),
+ ("1.2a: Gly 49,4%; K/R 0,22% dos resíduos (sempre antes de Pro); K/R em 4,3% das sequências", "Conferido no texto do R1", "confirmado"),
+ ("1.2a: 85,9% de Gly nas 147 cíclicas discordantes", "Só aparece na fala do revisor; não está no R1", "NÃO verificado"),
+ ("1.2b: 2 lineares + 1 cíclico polyGly entre os 80 por frente", "Conferido no texto do R1 (Seção 3.4)", "confirmado"),
+ ("1.4: posto médio do NGGRPDAP 6,7 inclui Δ", "Aritmética conferida; os seis postos vieram da Fig. 6B, não rederivados", "parcial"),
+ ("1.7: sinal de -12,2; rótulos '0./0.4'; 'ρ = -0.60'", "-12,2 conferido no texto; rótulos e hífen só vistos nas imagens, não reproduzidos", "parcial"),
+ ("Corte de treino do Boltz-2 (2023-06-01); conteúdo dos 4 artigos do 2.7; Ki de GORE1/2; YAML dos 3 outros finalistas", "Não conferidos em fonte primária", "NÃO verificado"),
 ]
 
 doc = Document()
@@ -173,7 +189,7 @@ def para(cell, text, bold=False, italic=False, size=None, color=None):
     return p
 
 
-t = doc.add_paragraph(); r = t.add_run("Checklist de resposta aos revisores"); r.bold = True; r.font.size = Pt(18)
+t = doc.add_paragraph(); r = t.add_run("Checklist de resposta aos revisores (versão final, auditada)"); r.bold = True; r.font.size = Pt(18)
 doc.add_paragraph("Manuscrito Frontiers 2051827 (major revision). Perguntas dos revisores em texto literal; resposta proposta para a carta (EN); tarefas como lista de verificação.")
 p = doc.add_paragraph()
 p.add_run("Legenda das caixas: ").bold = True
@@ -182,6 +198,16 @@ p.add_run("Estado verificado em 02/12/2026 contra 2051827_Manuscript - R1.docx e
 p = doc.add_paragraph()
 p.add_run("Atenção: ").bold = True
 p.add_run("as respostas estão redigidas para valer depois que a alteração correspondente for aplicada no manuscrito; os trechos entre [colchetes] dependem de resultados que ainda não existem (MD de 500 ns e resultado do teste 2.2). Nada aqui deve ir à carta antes disso.")
+
+doc.add_heading("Auditoria (02/12/2026)", level=2)
+ta = doc.add_table(rows=1, cols=3); ta.style = "Light Grid Accent 1"
+for c, h in zip(ta.rows[0].cells, ["Afirmação", "Como foi checada", "Resultado"]):
+    c.text = ""; para(c, h, bold=True, size=9)
+for a_, b_, c_ in AUD:
+    r_ = ta.add_row().cells
+    for c, tx in zip(r_, (a_, b_, c_)):
+        c.text = ""; para(c, tx, size=9, bold=(tx.isupper()))
+widths(ta, [7.2, 7.2, 2.8])
 
 doc.add_heading("Resumo", level=2)
 tb = doc.add_table(rows=1, cols=4); tb.style = "Light Grid Accent 1"
@@ -214,7 +240,7 @@ for iid, title, state, resp, tasks, ev in I:
     para(b, ev, size=9)
     widths(tb, [3.2, 14.0])
 
-out = ROOT / "Checklist_Revisores_Eulalio.docx"
+out = ROOT / "Checklist_Revisores_Eulalio_FINAL.docx"
 try:
     doc.save(out)
 except PermissionError:   # arquivo aberto no Word: salva ao lado, sem forcar
