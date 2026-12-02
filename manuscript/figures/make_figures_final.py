@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import spearmanr
 
-from frontiers_style import apply_style, mm_figsize, save_journal
+from frontiers_style import apply_style, italic_species, mm_figsize, save_journal
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent
@@ -132,7 +132,7 @@ def fig5():
         w, h = img.size
         a.imshow(img.crop((int(w * .12), int(h * .08), int(w * .92), int(h * .95))))
         a.axis("off")
-        a.set_title(ttl, loc="left", fontsize=9)
+        a.set_title(italic_species(ttl), loc="left", fontsize=9)   # m1: especie em italico
         a.text(-0.02, 1.0, L, transform=a.transAxes, fontweight="bold", va="bottom", ha="right")
     from matplotlib.lines import Line2D
     key = [Line2D([0], [0], color="#ff00ff", lw=4, label="anchor residue (closest to Asp189)"),

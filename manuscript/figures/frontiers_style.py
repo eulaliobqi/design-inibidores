@@ -22,6 +22,7 @@ Uso:
     ...
     save_journal(fig, OUT / "Figure9_E2_rescoring")   # grava png+pdf+tif e confere
 """
+import re
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -31,6 +32,32 @@ WIDTH_MM = {"single": 85.0, "double": 180.0}
 DPI = 300
 MIN_PT = 8.0          # piso de texto da revista, no tamanho final
 MAX_HEIGHT_MM = 240.0  # "nao exceder uma pagina"
+
+
+# --- nomes cientificos em italico -------------------------------------------------------------
+# Rotulo que e' SO o nome da especie: use style="italic" no proprio objeto de texto.
+# Rotulo MISTO (especie + sequencia, ou especie dentro de um titulo): use italic_species(), que
+# marca so o binomio com mathtext. O conjunto mathtext padrao (dejavusans) usa a mesma familia da
+# figura, entao o italico sai na mesma fonte do resto do texto.
+_GENERO = ("Spodoptera|Ostrinia|Diatraea|Chrysodeixis|Heliothis|Plutella|Anticarsia|Helicoverpa|"
+           "Manduca|Bombyx|Enterolobium|Trichoplusia|Lymantria")
+_EPITETO = ("frugiperda|litura|cosmioides|nubilalis|saccharalis|includens|virescens|xylostella|"
+            "gemmatalis|armigera|sexta|mori|contortisiliquum|ni|dispar")
+_RE_SP = re.compile(r"\b(?:(?:%s)|[A-Z]\.)\s?(?:%s)\b" % (_GENERO, _EPITETO))
+
+
+def italic_species(label: str) -> str:
+    r"""Poe em italico (mathtext) os nomes cientificos dentro de um rotulo misto.
+
+    "GGHSE, cyclic, A. gemmatalis" -> "GGHSE, cyclic, $\mathit{A.\ gemmatalis}$"
+    Nomes de ordem e familia (Lepidoptera, Noctuidae) nao sao tocados: nao entram na lista."""
+    def _it(m):
+        # `\!` cancela o espaco extra que o mathtext poe depois do ponto da abreviacao ("A. gemmatalis"),
+        # senao o rotulo sai com espaco duplo.
+        s = m.group(0).replace(" ", r"\ ").replace(r".\ ", r".\!\ ")
+        return r"$\mathit{%s}$" % s
+
+    return _RE_SP.sub(_it, label)
 
 
 def mm_figsize(width: str | float, height_mm: float):

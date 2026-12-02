@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import spearmanr
 
-from frontiers_style import apply_style, mm_figsize, save_journal
+from frontiers_style import apply_style, italic_species, mm_figsize, save_journal
 
 D, O, LG = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3]
 O.mkdir(parents=True, exist_ok=True)
@@ -180,7 +180,8 @@ def fig_md():
         b.bar(x + w, [v["contact_any_frac_4.5A"] for _, _, v in items], w, color=CF[F], alpha=.3, hatch="..")
         b.axhline(.7, ls="--", c="gray", lw=.8)
         b.set_xticks(x)
-        b.set_xticklabels([SHORT[k.split("__")[0]].replace(". ", ".") + " " + v["sequence"] + ("" if F == "L" or "ring_intact" not in v else (" ✓" if v["ring_intact"] else " ✗")) for _, k, v in items], rotation=90, ha="center", fontsize=6)
+        b.set_xticklabels([italic_species(SHORT[k.split("__")[0]].replace(". ", "."))   # m1: especie em italico
+                            + " " + v["sequence"] + ("" if F == "L" or "ring_intact" not in v else (" ✓" if v["ring_intact"] else " ✗")) for _, k, v in items], rotation=90, ha="center", fontsize=6)
         b.set_ylim(0, 1.05); b.set_xlim(-.7, len(items) - .3)
         b.set_ylabel(FNAME[F] + "\n" + T("fraction of frames", "fração dos quadros"))
     bs[0].legend(handles=[Patch(fc="gray", label=T("S1 occupancy ≤5 Å, 2nd half", "ocupância do S1 ≤5 Å, 2ª metade")),
