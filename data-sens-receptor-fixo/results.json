@@ -1,0 +1,426 @@
+{
+ "NGGRPDAP_L": {
+  "n_orig": 30,
+  "n_fixo": 500,
+  "distintas_orig": 24,
+  "distintas_fixo": 78,
+  "finalista_em_orig": 1,
+  "finalista_em_fixo": 0,
+  "rank_finalista_orig": 22,
+  "rank_finalista_fixo": null,
+  "frac_fixo_tambem_em_orig": 0.103,
+  "JS_medio_por_posicao": 0.307,
+  "consenso_orig": "GGGDSDAP",
+  "consenso_fixo": "GPGDSDSP",
+  "media_score_mpnn_orig": 0.853,
+  "media_score_mpnn_fixo": 1.17,
+  "boltz": {
+   "finalista": {
+    "sequence": "NGGRPDAP",
+    "n": 15,
+    "conf": 0.9361,
+    "iptm": 0.9529,
+    "plddt": 0.9319,
+    "mpnn_score": null
+   },
+   "fixo3": {
+    "sequence": "GPGLPDSP",
+    "n": 15,
+    "conf": 0.9137,
+    "iptm": 0.8658,
+    "plddt": 0.9256,
+    "mpnn_score": 1.003
+   },
+   "fixo4": {
+    "sequence": "GPGRPDSP",
+    "n": 15,
+    "conf": 0.9135,
+    "iptm": 0.9283,
+    "plddt": 0.9099,
+    "mpnn_score": 1.0163
+   },
+   "fixo8": {
+    "sequence": "GPGRADSP",
+    "n": 15,
+    "conf": 0.921,
+    "iptm": 0.9554,
+    "plddt": 0.9124,
+    "mpnn_score": 1.0491
+   },
+   "fixo5": {
+    "sequence": "GPGDPSSP",
+    "n": 15,
+    "conf": 0.8938,
+    "iptm": 0.8474,
+    "plddt": 0.9054,
+    "mpnn_score": 1.0189
+   },
+   "fixo9": {
+    "sequence": "GPGLSDSP",
+    "n": 15,
+    "conf": 0.9055,
+    "iptm": 0.8454,
+    "plddt": 0.9206,
+    "mpnn_score": 1.0496
+   },
+   "fixo6": {
+    "sequence": "GPGLPDAP",
+    "n": 15,
+    "conf": 0.8973,
+    "iptm": 0.8448,
+    "plddt": 0.9105,
+    "mpnn_score": 1.0441
+   },
+   "fixo2": {
+    "sequence": "GPGDSSSP",
+    "n": 15,
+    "conf": 0.9,
+    "iptm": 0.8539,
+    "plddt": 0.9115,
+    "mpnn_score": 0.9803
+   },
+   "fixo10": {
+    "sequence": "GPGLADSP",
+    "n": 15,
+    "conf": 0.8824,
+    "iptm": 0.7364,
+    "plddt": 0.9189,
+    "mpnn_score": 1.0504
+   },
+   "fixo7": {
+    "sequence": "GPGDASSP",
+    "n": 15,
+    "conf": 0.8537,
+    "iptm": 0.7667,
+    "plddt": 0.8755,
+    "mpnn_score": 1.0478
+   },
+   "fixo1": {
+    "sequence": "GPGRSDSP",
+    "n": 15,
+    "conf": 0.9248,
+    "iptm": 0.9203,
+    "plddt": 0.9259,
+    "mpnn_score": 0.978
+   }
+  }
+ },
+ "GQNDS_L": {
+  "n_orig": 30,
+  "n_fixo": 500,
+  "distintas_orig": 24,
+  "distintas_fixo": 44,
+  "finalista_em_orig": 1,
+  "finalista_em_fixo": 0,
+  "rank_finalista_orig": 8,
+  "rank_finalista_fixo": null,
+  "frac_fixo_tambem_em_orig": 0.159,
+  "JS_medio_por_posicao": 0.357,
+  "consenso_orig": "GDNSS",
+  "consenso_fixo": "GSDSS",
+  "media_score_mpnn_orig": 0.855,
+  "media_score_mpnn_fixo": 1.683,
+  "boltz": {
+   "fixo1": {
+    "sequence": "GSGSS",
+    "n": 15,
+    "conf": 0.8414,
+    "iptm": 0.5764,
+    "plddt": 0.9076,
+    "mpnn_score": 1.4783
+   },
+   "fixo2": {
+    "sequence": "GSGSG",
+    "n": 15,
+    "conf": 0.8943,
+    "iptm": 0.7621,
+    "plddt": 0.9273,
+    "mpnn_score": 1.4874
+   },
+   "fixo6": {
+    "sequence": "GDGGS",
+    "n": 15,
+    "conf": 0.8529,
+    "iptm": 0.637,
+    "plddt": 0.9069,
+    "mpnn_score": 1.5572
+   },
+   "finalista": {
+    "sequence": "GQNDS",
+    "n": 15,
+    "conf": 0.9223,
+    "iptm": 0.9022,
+    "plddt": 0.9273,
+    "mpnn_score": null
+   },
+   "fixo10": {
+    "sequence": "GDDGS",
+    "n": 15,
+    "conf": 0.8729,
+    "iptm": 0.6621,
+    "plddt": 0.9256,
+    "mpnn_score": 1.6026
+   },
+   "fixo8": {
+    "sequence": "GDGSS",
+    "n": 15,
+    "conf": 0.8366,
+    "iptm": 0.5532,
+    "plddt": 0.9074,
+    "mpnn_score": 1.5878
+   },
+   "fixo9": {
+    "sequence": "GSDGS",
+    "n": 15,
+    "conf": 0.8762,
+    "iptm": 0.7628,
+    "plddt": 0.9046,
+    "mpnn_score": 1.598
+   },
+   "fixo3": {
+    "sequence": "GSDSS",
+    "n": 15,
+    "conf": 0.8789,
+    "iptm": 0.7168,
+    "plddt": 0.9194,
+    "mpnn_score": 1.5146
+   },
+   "fixo5": {
+    "sequence": "GSGGS",
+    "n": 15,
+    "conf": 0.8555,
+    "iptm": 0.6521,
+    "plddt": 0.9063,
+    "mpnn_score": 1.5516
+   },
+   "fixo4": {
+    "sequence": "GDDSS",
+    "n": 15,
+    "conf": 0.8878,
+    "iptm": 0.7899,
+    "plddt": 0.9122,
+    "mpnn_score": 1.5404
+   },
+   "fixo7": {
+    "sequence": "GSNSS",
+    "n": 15,
+    "conf": 0.8706,
+    "iptm": 0.7361,
+    "plddt": 0.9043,
+    "mpnn_score": 1.5815
+   }
+  }
+ },
+ "GGHSE_M": {
+  "n_orig": 30,
+  "n_fixo": 500,
+  "distintas_orig": 15,
+  "distintas_fixo": 16,
+  "finalista_em_orig": 1,
+  "finalista_em_fixo": 241,
+  "rank_finalista_orig": 18,
+  "rank_finalista_fixo": 2,
+  "frac_fixo_tambem_em_orig": 0.25,
+  "JS_medio_por_posicao": 0.351,
+  "consenso_orig": "GGHSV",
+  "consenso_fixo": "GGHSE",
+  "media_score_mpnn_orig": 0.859,
+  "media_score_mpnn_fixo": 1.331,
+  "boltz": {
+   "finalista": {
+    "sequence": "GGHSE",
+    "n": 15,
+    "conf": 0.9016,
+    "iptm": 0.833,
+    "plddt": 0.9187,
+    "mpnn_score": null
+   },
+   "fixo8": {
+    "sequence": "GGGAE",
+    "n": 15,
+    "conf": 0.8541,
+    "iptm": 0.6202,
+    "plddt": 0.9126,
+    "mpnn_score": 1.304
+   },
+   "fixo5": {
+    "sequence": "GGHAE",
+    "n": 15,
+    "conf": 0.8868,
+    "iptm": 0.8319,
+    "plddt": 0.9005,
+    "mpnn_score": 1.2238
+   },
+   "fixo6": {
+    "sequence": "GGGSY",
+    "n": 15,
+    "conf": 0.8752,
+    "iptm": 0.7835,
+    "plddt": 0.8981,
+    "mpnn_score": 1.2401
+   },
+   "fixo2": {
+    "sequence": "GGHSV",
+    "n": 15,
+    "conf": 0.9329,
+    "iptm": 0.9432,
+    "plddt": 0.9303,
+    "mpnn_score": 1.1106
+   },
+   "fixo4": {
+    "sequence": "GGGSE",
+    "n": 15,
+    "conf": 0.8527,
+    "iptm": 0.6362,
+    "plddt": 0.9069,
+    "mpnn_score": 1.1984
+   },
+   "fixo3": {
+    "sequence": "GGGSV",
+    "n": 15,
+    "conf": 0.8383,
+    "iptm": 0.6677,
+    "plddt": 0.881,
+    "mpnn_score": 1.1903
+   },
+   "fixo1": {
+    "sequence": "GGHSY",
+    "n": 15,
+    "conf": 0.9227,
+    "iptm": 0.8855,
+    "plddt": 0.9321,
+    "mpnn_score": 1.0229
+   },
+   "fixo9": {
+    "sequence": "GGHAV",
+    "n": 15,
+    "conf": 0.898,
+    "iptm": 0.9215,
+    "plddt": 0.8921,
+    "mpnn_score": 1.3103
+   },
+   "fixo7": {
+    "sequence": "YGHSE",
+    "n": 15,
+    "conf": 0.8989,
+    "iptm": 0.8604,
+    "plddt": 0.9085,
+    "mpnn_score": 1.2438
+   },
+   "fixo10": {
+    "sequence": "HGHSE",
+    "n": 15,
+    "conf": 0.8835,
+    "iptm": 0.8301,
+    "plddt": 0.8969,
+    "mpnn_score": 1.3692
+   }
+  }
+ },
+ "GGKPGEP_M": {
+  "n_orig": 30,
+  "n_fixo": 500,
+  "distintas_orig": 9,
+  "distintas_fixo": 56,
+  "finalista_em_orig": 1,
+  "finalista_em_fixo": 0,
+  "rank_finalista_orig": 15,
+  "rank_finalista_fixo": null,
+  "frac_fixo_tambem_em_orig": 0.0,
+  "JS_medio_por_posicao": 0.367,
+  "consenso_orig": "GGKAGKP",
+  "consenso_fixo": "GGRGGLP",
+  "media_score_mpnn_orig": 0.858,
+  "media_score_mpnn_fixo": 1.379,
+  "boltz": {
+   "fixo1": {
+    "sequence": "GGRGGLP",
+    "n": 15,
+    "conf": 0.9244,
+    "iptm": 0.9069,
+    "plddt": 0.9288,
+    "mpnn_score": 1.2201
+   },
+   "finalista": {
+    "sequence": "GGKPGEP",
+    "n": 15,
+    "conf": 0.928,
+    "iptm": 0.9528,
+    "plddt": 0.9219,
+    "mpnn_score": null
+   },
+   "fixo5": {
+    "sequence": "GGKGGKP",
+    "n": 15,
+    "conf": 0.9208,
+    "iptm": 0.9254,
+    "plddt": 0.9197,
+    "mpnn_score": 1.3078
+   },
+   "fixo3": {
+    "sequence": "GGRGGEP",
+    "n": 15,
+    "conf": 0.9209,
+    "iptm": 0.9115,
+    "plddt": 0.9232,
+    "mpnn_score": 1.2927
+   },
+   "fixo6": {
+    "sequence": "GGKGGQP",
+    "n": 15,
+    "conf": 0.9211,
+    "iptm": 0.9252,
+    "plddt": 0.9201,
+    "mpnn_score": 1.3344
+   },
+   "fixo9": {
+    "sequence": "GGRGGTP",
+    "n": 15,
+    "conf": 0.9266,
+    "iptm": 0.9265,
+    "plddt": 0.9266,
+    "mpnn_score": 1.3462
+   },
+   "fixo7": {
+    "sequence": "GGKGGEN",
+    "n": 15,
+    "conf": 0.8914,
+    "iptm": 0.8153,
+    "plddt": 0.9105,
+    "mpnn_score": 1.3391
+   },
+   "fixo10": {
+    "sequence": "GGKGGTP",
+    "n": 15,
+    "conf": 0.9304,
+    "iptm": 0.9262,
+    "plddt": 0.9314,
+    "mpnn_score": 1.3479
+   },
+   "fixo8": {
+    "sequence": "GGRGGLN",
+    "n": 15,
+    "conf": 0.8892,
+    "iptm": 0.8062,
+    "plddt": 0.91,
+    "mpnn_score": 1.3394
+   },
+   "fixo2": {
+    "sequence": "GGKGGLP",
+    "n": 15,
+    "conf": 0.919,
+    "iptm": 0.9062,
+    "plddt": 0.9223,
+    "mpnn_score": 1.2421
+   },
+   "fixo4": {
+    "sequence": "GGRGGQP",
+    "n": 15,
+    "conf": 0.9287,
+    "iptm": 0.9476,
+    "plddt": 0.9239,
+    "mpnn_score": 1.3041
+   }
+  }
+ }
+}

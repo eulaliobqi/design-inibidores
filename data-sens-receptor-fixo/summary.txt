@@ -1,0 +1,52 @@
+== NGGRPDAP_L: original 24/30 distintas, receptor fixo 78/500; finalista nas sequencias: original 1x (rank 22), fixo 0x (rank None); JS por posicao 0.307; consenso GGGDSDAP -> GPGDSDSP
+   finalista  NGGRPDAP   n=15 conf=0.936 ipTM=0.953 pLDDT=0.932
+   fixo1      GPGRSDSP   n=15 conf=0.925 ipTM=0.920 pLDDT=0.926
+   fixo10     GPGLADSP   n=15 conf=0.882 ipTM=0.736 pLDDT=0.919
+   fixo2      GPGDSSSP   n=15 conf=0.900 ipTM=0.854 pLDDT=0.911
+   fixo3      GPGLPDSP   n=15 conf=0.914 ipTM=0.866 pLDDT=0.926
+   fixo4      GPGRPDSP   n=15 conf=0.913 ipTM=0.928 pLDDT=0.910
+   fixo5      GPGDPSSP   n=15 conf=0.894 ipTM=0.847 pLDDT=0.905
+   fixo6      GPGLPDAP   n=15 conf=0.897 ipTM=0.845 pLDDT=0.910
+   fixo7      GPGDASSP   n=15 conf=0.854 ipTM=0.767 pLDDT=0.875
+   fixo8      GPGRADSP   n=15 conf=0.921 ipTM=0.955 pLDDT=0.912
+   fixo9      GPGLSDSP   n=15 conf=0.905 ipTM=0.845 pLDDT=0.921
+   posicao do finalista entre 11: por conf #1, por ipTM #2
+== GQNDS_L: original 24/30 distintas, receptor fixo 44/500; finalista nas sequencias: original 1x (rank 8), fixo 0x (rank None); JS por posicao 0.357; consenso GDNSS -> GSDSS
+   finalista  GQNDS      n=15 conf=0.922 ipTM=0.902 pLDDT=0.927
+   fixo1      GSGSS      n=15 conf=0.841 ipTM=0.576 pLDDT=0.908
+   fixo10     GDDGS      n=15 conf=0.873 ipTM=0.662 pLDDT=0.926
+   fixo2      GSGSG      n=15 conf=0.894 ipTM=0.762 pLDDT=0.927
+   fixo3      GSDSS      n=15 conf=0.879 ipTM=0.717 pLDDT=0.919
+   fixo4      GDDSS      n=15 conf=0.888 ipTM=0.790 pLDDT=0.912
+   fixo5      GSGGS      n=15 conf=0.856 ipTM=0.652 pLDDT=0.906
+   fixo6      GDGGS      n=15 conf=0.853 ipTM=0.637 pLDDT=0.907
+   fixo7      GSNSS      n=15 conf=0.871 ipTM=0.736 pLDDT=0.904
+   fixo8      GDGSS      n=15 conf=0.837 ipTM=0.553 pLDDT=0.907
+   fixo9      GSDGS      n=15 conf=0.876 ipTM=0.763 pLDDT=0.905
+   posicao do finalista entre 11: por conf #1, por ipTM #1
+== GGHSE_M: original 15/30 distintas, receptor fixo 16/500; finalista nas sequencias: original 1x (rank 18), fixo 241x (rank 2); JS por posicao 0.351; consenso GGHSV -> GGHSE
+   finalista  GGHSE      n=15 conf=0.902 ipTM=0.833 pLDDT=0.919
+   fixo1      GGHSY      n=15 conf=0.923 ipTM=0.885 pLDDT=0.932
+   fixo10     HGHSE      n=15 conf=0.883 ipTM=0.830 pLDDT=0.897
+   fixo2      GGHSV      n=15 conf=0.933 ipTM=0.943 pLDDT=0.930
+   fixo3      GGGSV      n=15 conf=0.838 ipTM=0.668 pLDDT=0.881
+   fixo4      GGGSE      n=15 conf=0.853 ipTM=0.636 pLDDT=0.907
+   fixo5      GGHAE      n=15 conf=0.887 ipTM=0.832 pLDDT=0.900
+   fixo6      GGGSY      n=15 conf=0.875 ipTM=0.783 pLDDT=0.898
+   fixo7      YGHSE      n=15 conf=0.899 ipTM=0.860 pLDDT=0.908
+   fixo8      GGGAE      n=15 conf=0.854 ipTM=0.620 pLDDT=0.913
+   fixo9      GGHAV      n=15 conf=0.898 ipTM=0.921 pLDDT=0.892
+   posicao do finalista entre 11: por conf #3, por ipTM #5
+== GGKPGEP_M: original 9/30 distintas, receptor fixo 56/500; finalista nas sequencias: original 1x (rank 15), fixo 0x (rank None); JS por posicao 0.367; consenso GGKAGKP -> GGRGGLP
+   finalista  GGKPGEP    n=15 conf=0.928 ipTM=0.953 pLDDT=0.922
+   fixo1      GGRGGLP    n=15 conf=0.924 ipTM=0.907 pLDDT=0.929
+   fixo10     GGKGGTP    n=15 conf=0.930 ipTM=0.926 pLDDT=0.931
+   fixo2      GGKGGLP    n=15 conf=0.919 ipTM=0.906 pLDDT=0.922
+   fixo3      GGRGGEP    n=15 conf=0.921 ipTM=0.911 pLDDT=0.923
+   fixo4      GGRGGQP    n=15 conf=0.929 ipTM=0.948 pLDDT=0.924
+   fixo5      GGKGGKP    n=15 conf=0.921 ipTM=0.925 pLDDT=0.920
+   fixo6      GGKGGQP    n=15 conf=0.921 ipTM=0.925 pLDDT=0.920
+   fixo7      GGKGGEN    n=15 conf=0.891 ipTM=0.815 pLDDT=0.910
+   fixo8      GGRGGLN    n=15 conf=0.889 ipTM=0.806 pLDDT=0.910
+   fixo9      GGRGGTP    n=15 conf=0.927 ipTM=0.926 pLDDT=0.927
+   posicao do finalista entre 11: por conf #3, por ipTM #1

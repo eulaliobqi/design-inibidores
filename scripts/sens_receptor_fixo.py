@@ -2,8 +2,8 @@
 sens_receptor_fixo.py -- revisor 2, ponto 2.2: o redesenho do receptor no ProteinMPNN afeta os candidatos?
 No pipeline original o ProteinMPNN rodou sobre o complexo RFdiffusion sem fixar cadeia (cabecalho do FASTA:
 fixed_chains=[], designed_chains=['A','B']), ou seja, o receptor foi redesenhado e o peptideo foi amostrado
-condicionado a ele. Aqui: mesmos 4 esqueletos, MESMOS parametros (T=0,1, ruido 0,05, omit CX, 500 sequencias),
-unica mudanca = cadeia A (receptor, sequencia nativa) FIXA, so a B desenhada. Depois, Boltz-2 (receptor nativo,
+condicionado a ele. Aqui: mesmos 4 esqueletos e mesmos T=0,1, ruido 0,05, omit CX; mudancas = cadeia A (receptor,
+sequencia nativa) FIXA, so a B desenhada, e 500 sequencias por esqueleto (o conjunto original tinha 30). Depois, Boltz-2 (receptor nativo,
 como no manuscrito) no finalista + as N melhores sequencias distintas do novo conjunto.
 
 Subcomandos:

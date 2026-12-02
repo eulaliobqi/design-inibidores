@@ -83,9 +83,24 @@ R1 já diz em 3.3 que 527/543 são pares sequência–alvo e que correspondem a 
 
 ## 9. Item 2.2: receptor redesenhado no ProteinMPNN
 
-**Verificado:** no pipeline original, o cabeçalho do FASTA do NGGRPDAP traz `fixed_chains=[], designed_chains=['A','B']`: o receptor foi redesenhado (recuperação de sequência ~0,40) e o peptídeo foi amostrado condicionado a ele. O Boltz-2 usou a sequência **nativa** do receptor (conferido no YAML do NGGRPDAP; os outros 3 não foram abertos). **Teste de sensibilidade:** mesmos 4 esqueletos e mesmos parâmetros (T = 0,1, ruído 0,05, sem C e X, 500 sequências), só com a cadeia A fixa; Boltz-2 no finalista e nas 10 melhores sequências novas de cada esqueleto (3 sementes × 5 amostras). Cabeçalho confirmado no novo FASTA: `fixed_chains=['A'], designed_chains=['B']`. Script: `scripts/sens_receptor_fixo.py`. **Resultados: ver a seção final deste documento (preenchida quando o Boltz-2 terminar).**
+**Verificado:** no pipeline original, o cabeçalho do FASTA do NGGRPDAP traz `fixed_chains=[], designed_chains=['A','B']`: o receptor foi redesenhado e o peptídeo foi amostrado condicionado a ele. O Boltz-2 usou a sequência **nativa** do receptor (conferido no YAML do NGGRPDAP; os outros 3 não foram abertos).
 
-Texto de Métodos proposto (2.4): "In the generative step, ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned; only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the scores. As a sensitivity test, we repeated the sequence design with the receptor fixed (Supplementary Table SZ)."
+**Teste de sensibilidade (rodado em 02/12/2026; `scripts/sens_receptor_fixo.py`, dados em `data-sens-receptor-fixo/`):** mesmos 4 esqueletos, cadeia A (receptor) fixa e só a B desenhada (cabeçalho novo confirmado: `fixed_chains=['A'], designed_chains=['B']`), T = 0,1, ruído 0,05, sem C e X. **Diferença de delineamento que tenho de declarar:** o conjunto original tinha **30 sequências por esqueleto** (31 registros com a nativa), e o novo tem **500**; eu havia escrito antes que eram os mesmos parâmetros, e isso estava errado quanto ao número de sequências. Em seguida, Boltz-2 (receptor nativo, 3 sementes × 5 amostras = 15 predições) no finalista e nas 10 melhores sequências distintas do conjunto novo, escolhidas pelo escore do ProteinMPNN (não pelo Boltz-2).
+
+| Finalista (esqueleto) | Finalista aparece no conjunto com receptor fixo? | Consenso original → fixo | Posição do finalista entre 11 (confiança / ipTM) | Melhor alternativa por confiança |
+|---|---|---|---|---|
+| NGGRPDAP (L) | 0 de 500 | GGGDSDAP → GPGDSDSP | 1º / 2º | GPGRSDSP, 0,925 contra 0,936 do finalista |
+| GQNDS (L) | 0 de 500 | GDNSS → GSDSS | 1º / 1º | GSGSG, 0,894 contra 0,922 |
+| GGHSE (M) | **241 de 500** | GGHSV → GGHSE | 3º / 5º | GGHSV, 0,933 contra 0,902 (acima do finalista) |
+| GGKPGEP (M) | 0 de 500 | GGKAGKP → GGRGGLP | 3º / 1º | GGKGGTP, 0,930 contra 0,928 (acima do finalista) |
+
+Distância de Jensen–Shannon média por posição entre os dois conjuntos: 0,31 a 0,37. Sequências distintas no conjunto novo: 78, 44, 16 e 56 (de 500).
+
+**Leitura honesta:** o redesenho do receptor mudou **quais sequências são amostradas**: 3 dos 4 finalistas não são regenerados com o receptor fixo, mesmo em 500 amostras; só o GGHSE é, em 48%. Mas **o nível dos escores do Boltz-2 não mudou**: com o receptor nativo, as alternativas pontuam de forma comparável, e em dois esqueletos algumas pontuam mais que o finalista (GGHSV e GGHSY no GGHSE; GGKGGTP e GGRGGQP no GGKPGEP). Os finalistas ficam em 1º a 3º por confiança entre 11. **Viés a declarar:** os finalistas foram escolhidos originalmente por escore alto do Boltz-2, e as novas sequências foram escolhidas pelo escore do ProteinMPNN, então a comparação favorece os finalistas. **Ressalvas:** (i) as sequências do conjunto novo **não passaram pelo critério anticlivagem**, então várias têm R, L ou Y (por exemplo GPGRSDSP, GPGLPDSP, GGHSY); (ii) o escore do ProteinMPNN do conjunto original cobre as duas cadeias e o do novo só a B, então não são comparáveis e não os comparei; (iii) n = 4 esqueletos.
+
+Conclusão para a carta: os finalistas não parecem artefato de resíduos do receptor que não existem nos alvos, porque o Boltz-2 os re-dobra com a sequência nativa e eles pontuam entre os melhores das alternativas, mas **também não são claramente melhores que as alternativas geradas com receptor fixo**. Isso reforça enquadrar a lista como priorização e não como "os melhores".
+
+Texto de Métodos proposto (2.4): "In the generative step, ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned; only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the scores. As a sensitivity test, we repeated the sequence design with the receptor fixed (500 sequences per backbone, versus 30 in the original run) (Supplementary Table SZ)."
 
 ## 10. Item 2.3a: Boltz-2 contra cristais (com ressalva nova)
 

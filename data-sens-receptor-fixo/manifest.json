@@ -1,0 +1,354 @@
+{
+ "NGGRPDAP_L__finalista": {
+  "id": "NGGRPDAP_L",
+  "tag": "finalista",
+  "sequence": "NGGRPDAP",
+  "mpnn_score": null,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo1": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo1",
+  "sequence": "GPGRSDSP",
+  "mpnn_score": 0.978,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo2": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo2",
+  "sequence": "GPGDSSSP",
+  "mpnn_score": 0.9803,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo3": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo3",
+  "sequence": "GPGLPDSP",
+  "mpnn_score": 1.003,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo4": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo4",
+  "sequence": "GPGRPDSP",
+  "mpnn_score": 1.0163,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo5": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo5",
+  "sequence": "GPGDPSSP",
+  "mpnn_score": 1.0189,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo6": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo6",
+  "sequence": "GPGLPDAP",
+  "mpnn_score": 1.0441,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo7": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo7",
+  "sequence": "GPGDASSP",
+  "mpnn_score": 1.0478,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo8": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo8",
+  "sequence": "GPGRADSP",
+  "mpnn_score": 1.0491,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo9": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo9",
+  "sequence": "GPGLSDSP",
+  "mpnn_score": 1.0496,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "NGGRPDAP_L__fixo10": {
+  "id": "NGGRPDAP_L",
+  "tag": "fixo10",
+  "sequence": "GPGLADSP",
+  "mpnn_score": 1.0504,
+  "species": "Agemmatalis",
+  "front": "L"
+ },
+ "GQNDS_L__finalista": {
+  "id": "GQNDS_L",
+  "tag": "finalista",
+  "sequence": "GQNDS",
+  "mpnn_score": null,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo1": {
+  "id": "GQNDS_L",
+  "tag": "fixo1",
+  "sequence": "GSGSS",
+  "mpnn_score": 1.4783,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo2": {
+  "id": "GQNDS_L",
+  "tag": "fixo2",
+  "sequence": "GSGSG",
+  "mpnn_score": 1.4874,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo3": {
+  "id": "GQNDS_L",
+  "tag": "fixo3",
+  "sequence": "GSDSS",
+  "mpnn_score": 1.5146,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo4": {
+  "id": "GQNDS_L",
+  "tag": "fixo4",
+  "sequence": "GDDSS",
+  "mpnn_score": 1.5404,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo5": {
+  "id": "GQNDS_L",
+  "tag": "fixo5",
+  "sequence": "GSGGS",
+  "mpnn_score": 1.5516,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo6": {
+  "id": "GQNDS_L",
+  "tag": "fixo6",
+  "sequence": "GDGGS",
+  "mpnn_score": 1.5572,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo7": {
+  "id": "GQNDS_L",
+  "tag": "fixo7",
+  "sequence": "GSNSS",
+  "mpnn_score": 1.5815,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo8": {
+  "id": "GQNDS_L",
+  "tag": "fixo8",
+  "sequence": "GDGSS",
+  "mpnn_score": 1.5878,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo9": {
+  "id": "GQNDS_L",
+  "tag": "fixo9",
+  "sequence": "GSDGS",
+  "mpnn_score": 1.598,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GQNDS_L__fixo10": {
+  "id": "GQNDS_L",
+  "tag": "fixo10",
+  "sequence": "GDDGS",
+  "mpnn_score": 1.6026,
+  "species": "Onubilalis",
+  "front": "L"
+ },
+ "GGHSE_M__finalista": {
+  "id": "GGHSE_M",
+  "tag": "finalista",
+  "sequence": "GGHSE",
+  "mpnn_score": null,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo1": {
+  "id": "GGHSE_M",
+  "tag": "fixo1",
+  "sequence": "GGHSY",
+  "mpnn_score": 1.0229,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo2": {
+  "id": "GGHSE_M",
+  "tag": "fixo2",
+  "sequence": "GGHSV",
+  "mpnn_score": 1.1106,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo3": {
+  "id": "GGHSE_M",
+  "tag": "fixo3",
+  "sequence": "GGGSV",
+  "mpnn_score": 1.1903,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo4": {
+  "id": "GGHSE_M",
+  "tag": "fixo4",
+  "sequence": "GGGSE",
+  "mpnn_score": 1.1984,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo5": {
+  "id": "GGHSE_M",
+  "tag": "fixo5",
+  "sequence": "GGHAE",
+  "mpnn_score": 1.2238,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo6": {
+  "id": "GGHSE_M",
+  "tag": "fixo6",
+  "sequence": "GGGSY",
+  "mpnn_score": 1.2401,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo7": {
+  "id": "GGHSE_M",
+  "tag": "fixo7",
+  "sequence": "YGHSE",
+  "mpnn_score": 1.2438,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo8": {
+  "id": "GGHSE_M",
+  "tag": "fixo8",
+  "sequence": "GGGAE",
+  "mpnn_score": 1.304,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo9": {
+  "id": "GGHSE_M",
+  "tag": "fixo9",
+  "sequence": "GGHAV",
+  "mpnn_score": 1.3103,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGHSE_M__fixo10": {
+  "id": "GGHSE_M",
+  "tag": "fixo10",
+  "sequence": "HGHSE",
+  "mpnn_score": 1.3692,
+  "species": "Sfrugiperda",
+  "front": "M"
+ },
+ "GGKPGEP_M__finalista": {
+  "id": "GGKPGEP_M",
+  "tag": "finalista",
+  "sequence": "GGKPGEP",
+  "mpnn_score": null,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo1": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo1",
+  "sequence": "GGRGGLP",
+  "mpnn_score": 1.2201,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo2": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo2",
+  "sequence": "GGKGGLP",
+  "mpnn_score": 1.2421,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo3": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo3",
+  "sequence": "GGRGGEP",
+  "mpnn_score": 1.2927,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo4": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo4",
+  "sequence": "GGRGGQP",
+  "mpnn_score": 1.3041,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo5": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo5",
+  "sequence": "GGKGGKP",
+  "mpnn_score": 1.3078,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo6": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo6",
+  "sequence": "GGKGGQP",
+  "mpnn_score": 1.3344,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo7": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo7",
+  "sequence": "GGKGGEN",
+  "mpnn_score": 1.3391,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo8": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo8",
+  "sequence": "GGRGGLN",
+  "mpnn_score": 1.3394,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo9": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo9",
+  "sequence": "GGRGGTP",
+  "mpnn_score": 1.3462,
+  "species": "Agemmatalis",
+  "front": "M"
+ },
+ "GGKPGEP_M__fixo10": {
+  "id": "GGKPGEP_M",
+  "tag": "fixo10",
+  "sequence": "GGKGGTP",
+  "mpnn_score": 1.3479,
+  "species": "Agemmatalis",
+  "front": "M"
+ }
+}

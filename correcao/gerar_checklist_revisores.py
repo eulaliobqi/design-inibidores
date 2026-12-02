@@ -99,10 +99,10 @@ I = [
   [(N, "Frase no abstract (Methods)"), (N, "Parágrafo na introdução antes de 'Here, we hypothesize...'"), (N, "Título (junto com R1.1)")],
   "CORRECOES §1."),
  ("R2.2", "Por que o receptor foi redesenhado no ProteinMPNN", P,
-  "In the generative step ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned and only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the reported scores. As a sensitivity test we repeated the sequence design with the receptor fixed on the four final backbones and re-folded the finalist and the ten best new sequences per backbone with Boltz-2. [RESULTS TO BE ADDED when the run finishes; see Section 9 of the corrections document.]",
-  [(D, "Confirmado: FASTA original 'fixed_chains=[], designed_chains=[A,B]'; YAML do Boltz-2 com receptor nativo (conferido só no NGGRPDAP)"), (D, "Teste com receptor fixo lançado (cabeçalho novo: fixed_chains=['A'])"),
-   (N, "Resultados do Boltz-2 (em andamento no servidor, screen sens-rec-fixo)"), (N, "Conferir o YAML dos outros 3 finalistas"), (N, "Frase nos Métodos 2.4 e tabela suplementar SZ")],
-  "scripts/sens_receptor_fixo.py; data-sens-receptor-fixo/ no servidor."),
+  "In the generative step ProteinMPNN was run on the RFdiffusion complex without fixing the receptor chain, so both chains were redesigned and only the peptide chain was retained. All candidates were then re-folded with Boltz-2 using the native receptor sequence, so the receptor redesign does not enter the reported scores. As a sensitivity test we repeated the sequence design with the receptor fixed on the four final backbones (500 sequences per backbone, versus 30 in the original run). With the receptor fixed, ProteinMPNN did not regenerate three of the four final peptides (NGGRPDAP, GQNDS and GGKPGEP were absent from all 500 samples) and regenerated GGHSE in 241 of 500; position-wise amino-acid distributions differed (mean Jensen-Shannon distance 0.31-0.37). We re-folded with Boltz-2, using the native receptor, each final peptide and the ten best new sequences of its backbone. The final peptides ranked 1st, 1st, 3rd and 3rd of 11 by confidence (NGGRPDAP, GQNDS, GGHSE, GGKPGEP) and 2nd, 1st, 5th and 1st by ipTM. Alternatives designed with the fixed receptor scored comparably, and for two backbones (GGHSE, GGKPGEP) some scored higher than the final peptide. Because the final peptides were originally selected for high Boltz-2 scores whereas the new sequences were chosen by ProteinMPNN score, this comparison favours the final peptides, and the new sequences were not filtered by the cleavage criterion. We conclude that redesigning the receptor changed which sequences were sampled but not the level of Boltz-2 scores: the final peptides do not appear to be artefacts of receptor residues absent from the targets, but they are also not uniquely best.",
+  [(D, "Confirmado: FASTA original 'fixed_chains=[], designed_chains=[A,B]'; YAML do Boltz-2 com receptor nativo (conferido só no NGGRPDAP)"), (D, "Teste com receptor fixo rodado (cabeçalho novo: fixed_chains=['A']); atenção: 500 sequências no novo contra 30 no original"),
+   (D, "Resultados do Boltz-2 prontos (data-sens-receptor-fixo/; 4 esqueletos x 11 sequencias x 15 predições)"), (N, "Conferir o YAML dos outros 3 finalistas"), (N, "Frase nos Métodos 2.4 e tabela suplementar SZ")],
+  "scripts/sens_receptor_fixo.py; data-sens-receptor-fixo/ (resultados no repositório); CORRECOES §9."),
  ("R2.3a", "O Boltz-2 reproduz os modos de ligação experimentais?", P,
   "Four of the seven complexes tested (2PTC, 1SFI, 1AVW, 1TAB) were released before the Boltz-2 training cutoff and are therefore likely part of its training data; three were reproduced (DockQ 0.94-0.98), which shows recall of known binding modes, while 1TAB was not (DockQ 0.05). On three complexes released afterwards, the top-ranked model was of medium quality for two (8UO7, 8WK1; DockQ 0.65 and 0.67) and incorrect for one (9CT1; DockQ 0.05), although a correct pose was present among its 15 models (best DockQ 0.90). We therefore treat Boltz-2 poses as hypotheses to be tested by molecular dynamics (Supplementary Table SX).",
   [(D, "Análise feita: 7 complexos x 15 modelos (data-boltz-vs-crystal/results.csv)"), (N, "Tabela suplementar SX"), (N, "Verificar o corte de treino no artigo do Boltz-2 (2023-06-01 vem de fontes secundárias)"),
@@ -215,4 +215,8 @@ for iid, title, state, resp, tasks, ev in I:
     widths(tb, [3.2, 14.0])
 
 out = ROOT / "Checklist_Revisores_Eulalio.docx"
-doc.save(out); print("ok", out, len(I), "itens")
+try:
+    doc.save(out)
+except PermissionError:   # arquivo aberto no Word: salva ao lado, sem forcar
+    out = out.with_name(out.stem + "_atualizado.docx"); doc.save(out)
+print("ok", out, len(I), "itens")
